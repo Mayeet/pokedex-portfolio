@@ -1,0 +1,411 @@
+{
+  "pokedexEntry": {
+    "trainerCard": {"id":"13270","name":"Mahith","started":"2006-07-27","specialty":"Supply Chain & Analytics","school":"Texas A&M University","major":"Supply Chain Management & MIS","status":"Business Honors","city":"Austin, TX","strategyNote":"In Pokémon strategy, I like thinking about how a team’s abilities and moves work together."},
+    "dexNumber": "001",
+    "name": "Mahith Gujja",
+    "species": "Analyst Pokémon",
+    "ht": "6'0\"",
+    "wt": "??? lbs.",
+    "category": "The Supply Chain & Analytics Strategist",
+    "types": ["Supply Chain", "MIS"],
+    "education": "Texas A&M University | Mays Business School, Business Honors",
+    "degree": "BBA in Management Information Systems & Supply Chain Management",
+    "graduation": "May 2028",
+    "majorGpa": "4.0/4.0 Major GPA",
+    "location": "Austin, Texas (Open to relocate)",
+    "citizenship": "US Citizen",
+    "nature": "Analytical (+Data, +Execution)",
+    "heldItem": "SQL Terminal & Basketball",
+    "flavorText": "Supply Chain Management and Management Information Systems student at Texas A&M who is passionate in the tech industry and creating fun projects! Constantly learning and growing every day :)",
+    "aboutParagraphs": [
+      "Outside of school and work I like to play basketball, play video games, watch anime, and explore new places and cities!",
+      "For Spring 2027 I will be studying abroad in Madrid and I am very excited because I have never been to Europe before and I am sure that I will make a lot of new memories and have lots of fun.",
+      "Some of my favorite games include Pokemon (obviously), specifically Pokemon Platinum, Black and White 2, and Emerald and I like to play games like Fortnite, Smash Ultimate, and NBA2K as well.",
+      "I love playing basketball and I have even played on my school team and I can dunk (barely) as well!",
+      "My favorite animes include HunterxHunter, Attack on Titan, and Demon Slayer and feel free to reach out if you want to know about anything else as I love meeting new people!"
+    ],
+    "sprites": {
+      "normal": "/sprites/mahithNormal.png",
+      "trainer": "/sprites/mahithTrainer.png",
+      "shiny": "/sprites/mahithShiny.svg"
+    },
+    "links": {
+      "email": "mailto:mahithgujja@gmail.com",
+      "phone": "832 913 9489",
+      "linkedin": "https://www.linkedin.com/in/mahithgujja/",
+      "github": ""
+    }
+  },
+  "abilities": {
+    "primary": {
+      "name": "Supply Risk Radar",
+      "description": "When a price looks off, I like to follow it back to the source. Sometimes the explanation is in a purchase order. Sometimes a tariff changed what a whole shipment would cost."
+    },
+    "hidden": {
+      "name": "Rapid AI Builder",
+      "description": "If I keep doing the same task by hand, I start wondering how much of it a tool could handle. That’s how I approached weekly reporting at NXP."
+    }
+  },
+  "evolutionLine": [
+    {
+      "stage": "Stage 1",
+      "dexNumber": "001",
+      "name": "Mahith",
+      "status": "Current Form",
+      "unlocked": true,
+      "evolveTrigger": "",
+      "description": "Right now I’m at Texas A&M studying how supply chains and information systems work. I get to try those ideas out whenever I build something of my own."
+    },
+    {
+      "stage": "Stage 2",
+      "dexNumber": "002",
+      "name": "???",
+      "status": "Undiscovered",
+      "unlocked": false,
+      "evolveTrigger": "Lv. ???",
+      "description": "Evolution data not yet registered in the Pokédex. Keep gaining XP to unlock this next form."
+    },
+    {
+      "stage": "Stage 3",
+      "dexNumber": "003",
+      "name": "???",
+      "status": "Undiscovered",
+      "unlocked": false,
+      "evolveTrigger": "Lv. ???",
+      "description": "Final evolution remains a mystery. Future milestones and quests still ahead."
+    }
+  ],
+  "baseStats": [
+    {
+      "stat": "HP",
+      "label": "Supply Chain",
+      "value": 96,
+      "proof": "At Flex, I wanted to know which suppliers a tariff change would hit hardest. Mapping the exposure across more than 2,300 suppliers put a dollar figure on the risk: $44 million."
+    },
+    {
+      "stat": "ATK",
+      "label": "Product Management",
+      "value": 92,
+      "proof": "At Product@TAMU, I led the team that shipped AggieCourse AI. Four sprints meant four chances to decide what students needed first and what could wait."
+    },
+    {
+      "stat": "DEF",
+      "label": "AI & Automation",
+      "value": 94,
+      "proof": "Weekly reports used to mean another round of spreadsheet prep. At NXP, I built an agent to handle part of that work and cut prep time by 36%."
+    },
+    {
+      "stat": "SPA",
+      "label": "Python",
+      "value": 93,
+      "proof": "I used Python to bring USDA food data into NutrientOptimizer. That gave me a way to answer a question I care about when I cook: which foods fit both my budget and my nutrition goals?"
+    },
+    {
+      "stat": "SPD",
+      "label": "SQL",
+      "value": 95,
+      "proof": "At Flexera, our nightly data refresh took more than two hours. I traced the slowdown in SQL and changed the job to load only new or updated records. It ran 25% faster."
+    },
+    {
+      "stat": "SPE",
+      "label": "Excel",
+      "value": 95,
+      "proof": "At Flex, I lined up supplier quotes, purchase orders, and parts costs in Excel. When the prices disagreed, I could trace them back to individual parts. That narrowed the search to 38 outliers."
+    }
+  ],
+  "experiences": [
+    {
+      "slot": 1,
+      "activeMove": true,
+      "moveName": "Roadmap Sync",
+      "moveStory": "I use customer and supply data to figure out where chip designs lose traction. Those patterns helped me prioritize three features for our roadmap.",
+      "company": "NXP Semiconductors",
+      "logo": "/sprites/resume/nxp.webp",
+      "summary": "I track supply risks across 50,000+ customer accounts and automate weekly reporting on chip demand and inventory.",
+      "role": "Semiconductor & Business Analytics Intern (Incoming Spring 2027 PM & Supply Chain Intern)",
+      "location": "Austin, Texas",
+      "timeframe": "September 2026 to Present | Incoming January 2027 to April 2027",
+      "type": "Steel",
+      "category": "Physical",
+      "power": "50K+ Accts",
+      "pp": "15/15",
+      "tools": ["SQL", "Power BI", "Jira", "LangChain", "E2B", "Excel"],
+      "bullets": [
+        "Directing semiconductor portfolio and supply risk analytics across 50,000+ customer accounts in SQL and Power BI, isolating design win drop offs and supply risks to prioritize 3 roadmap features tracked in Jira.",
+        "Constructing an AI agent with LangChain and E2B code sandboxes to automate weekly POS demand and inventory reporting in Excel and Power BI, cutting manual data prep time by 36%."
+      ]
+    },
+    {
+      "slot": 2,
+      "activeMove": true,
+      "moveName": "Sensor Fusion",
+      "moveStory": "I line up the sensor logs from two vessels to see where their readings agree and where they tell different stories.",
+      "company": "Triton Autonomy",
+      "logo": "/sprites/resume/triton-autonomy.webp",
+      "summary": "I analyze sensor data from two autonomous vessels and size Southeast Asian markets for maritime pilot projects.",
+      "role": "Autonomous Systems Associate (Part Time)",
+      "location": "Hoboken, New Jersey (Remote)",
+      "timeframe": "August 2026 to Present",
+      "type": "Water",
+      "category": "Special",
+      "power": "$6M Seed",
+      "pp": "15/15",
+      "tools": ["Python", "Excel", "LiDAR", "Radar", "Sonar", "Commercialization"],
+      "bullets": [
+        "Synthesizing LiDAR, radar, sonar, and telemetry logs in Python and Excel across 2 TritonOS autonomous maritime vessels, assessing sensor fusion performance and false positive rates to inform detection, reliability, and navigation priorities.",
+        "Formulating unit economics models, commercialization roadmaps, and investor materials for a $6M seed raise, sizing defense markets to identify paid maritime pilot opportunities across Southeast Asia."
+      ]
+    },
+    {
+      "slot": 3,
+      "activeMove": true,
+      "moveName": "Tariff Shield",
+      "moveStory": "I built a simulator so we could ask what a tariff change would mean for a particular supplier and see how much spending was exposed.",
+      "company": "Flex (formerly Flextronics)",
+      "logo": "/sprites/resume/flex.webp",
+      "summary": "I built a simulator that identified $44M in tariff exposure and tested how shifting orders could reduce delivery delays.",
+      "role": "Supply Chain Analytics Intern",
+      "location": "Austin, Texas",
+      "timeframe": "May 2026 to August 2026",
+      "type": "Steel",
+      "category": "Physical",
+      "power": "$44M Risk",
+      "pp": "10/10",
+      "tools": ["SAP S/4HANA", "Claude API", "SQL", "Tableau", "Excel"],
+      "bullets": [
+        "Built an AI supplier risk simulator across 2,300+ suppliers in 63 countries using live market and geopolitical feeds via Claude API, uncovering $44M in tariff exposure across 85% of tracked spend.",
+        "Detected $2.2M in pricing variance across 180 parts by reconciling supplier quotes, purchase orders, and costed BOMs in SAP S/4HANA and Excel, isolating 38 sourcing outliers for renegotiation.",
+        "Simulated order reallocation scenarios in Excel and Tableau against 30 to 60 day ERP lead time baselines, flagging regional bottlenecks to model a 10% reduction in delivery delays."
+      ]
+    },
+    {
+      "slot": 4,
+      "activeMove": true,
+      "moveName": "Compliance Pulse",
+      "moveStory": "When a regulation changes, the first thing I want to see is the original wording. I built a tool that links each update back to its source so readers can check it themselves.",
+      "company": "Avanon",
+      "logo": "/sprites/resume/avanon.webp",
+      "summary": "I built a tool that turns updates from 180+ regulatory sources into cited briefs in under 90 seconds.",
+      "role": "AI Product & Analytics Associate (Part Time)",
+      "location": "Austin, Texas (Remote)",
+      "timeframe": "January 2026 to April 2026",
+      "type": "Psychic",
+      "category": "Special",
+      "power": "$50K+ Rev",
+      "pp": "15/15",
+      "tools": ["Python", "Agentix", "Semantic Search", "CRM Automation"],
+      "bullets": [
+        "Developed an AI compliance platform across 180+ SEC, MiCA, and MAS sources combining semantic retrieval, relevance scoring, and citation checks to produce traceable regulatory updates in under 90 seconds.",
+        "Automated lead scoring, prioritization, and routing in Python on Agentix across 100+ target firms using firmographic and behavioral signals.",
+        "Converted 25% of routed prospects into discovery calls through automated CRM triggers and follow up workflows, closing 15+ clients and generating $50K+ in revenue."
+      ]
+    },
+    {
+      "slot": 5,
+      "activeMove": false,
+      "moveName": "Pipeline Boost",
+      "company": "Flexera Global Inc.",
+      "logo": "/sprites/resume/flexera-global.webp",
+      "summary": "I analyzed 15,000+ virtual agent sessions to find where customers dropped off and improve how support chats were routed.",
+      "role": "Data Analyst Intern",
+      "location": "Houston, Texas",
+      "timeframe": "June 2025 to August 2025",
+      "type": "Electric",
+      "category": "Special",
+      "power": "25% Faster",
+      "pp": "20/20",
+      "tools": ["SQL", "Power BI (DAX)", "Python", "DataMorphix PRIME", "ETL"],
+      "bullets": [
+        "Designed SQL star schemas and Power BI dashboards across 15,000+ virtual agent sessions with DAX measures tracking 50% self service resolution and user funnel drop offs.",
+        "Accelerated a 2+ hour nightly ETL pipeline by 25%, tracing SQL bottlenecks in DataMorphix PRIME and replacing full table refreshes with incremental loads and composite indexes.",
+        "Analyzed session logs and behavioral signals in Python and SQL to refine live routing rules, lifting first contact resolution by 28% and cutting chat abandonment by 31%."
+      ]
+    },
+    {
+      "slot": 6,
+      "activeMove": false,
+      "moveName": "Freight Audit",
+      "company": "Zentech Inc.",
+      "logo": "/sprites/resume/zentech.webp",
+      "summary": "I audited $3M+ in procurement spending to trace freight costs and flag reliance on a single supplier.",
+      "role": "Global Supply Chain Management Intern",
+      "location": "Houston, Texas",
+      "timeframe": "January 2025 to May 2025",
+      "type": "Ground",
+      "category": "Physical",
+      "power": "$3M+ Spend",
+      "pp": "15/15",
+      "tools": ["Excel Power Query", "Excel VBA", "Tableau", "Procurement"],
+      "bullets": [
+        "Assessed commodity and tariff risks across 5 global fabrication hubs using Excel Power Query and BLS market reports, modeling marine steel and equipment cost escalation for 3 EPC bid scenarios.",
+        "Audited $3M+ in project procurement spend across 4 global business units using Excel VBA and Tableau, isolating unallocated freight cost drivers and a 40% single source supplier concentration risk.",
+        "Expedited 150+ marine equipment purchase orders across US, Middle East, and Asia hubs in Excel, benchmarking vendor lead times to cut delays by 14%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "tmNumber": "TM01",
+      "title": "NutrientOptimizer",
+      "cardTitle": "NutrientOptimizer",
+      "thumbnail": {"src": "/projects/nutrient-optimizer.webp", "width": 1403, "height": 948},
+      "links": [
+        {"label": "Open app", "url": "https://nutrient-optimizer-mdmdic918-mayeet-7442s-projects.vercel.app/"}
+      ],
+      "summary": "Find a low-cost mix of foods that meets your nutrient targets. Compare 8,789 foods and see which requirements drive the price.",
+      "subtitle": "Optimization Web App",
+      "category": "Optimization",
+      "type": "Electric",
+      "headlineMetric": "8,789 Foods | 290K+ Points",
+      "tools": ["Python", "SQLite", "JavaScript", "Linear Programming", "Vercel"],
+      "bullets": [
+        "Engineered a Vercel diet optimizer in JavaScript with a two phase simplex solver, letting users compare 8,789 foods across 66 constraints and 33 nutrients with budget filters and shareable scenarios.",
+        "Integrated a Python/SQLite USDA data pipeline across 290,037 points, using LP duals and 16 point sensitivity curves to explain how 3 binding nutrient constraints drove 90% of optimal daily cost.",
+        "Validated data quality against BLS benchmarks, finding 4 pricing defects that understated cost by 31% and deploying a 27 case regression suite to prevent repeat errors."
+      ]
+    },
+    {
+      "tmNumber": "TM02",
+      "title": "NBA Shot Probability Modeling & Defensive Movement Analysis",
+      "cardTitle": "NBA Shot Model",
+      "thumbnail": {"src": "/projects/nba-shot-model.webp", "width": 1400, "height": 939},
+      "links": [
+        {"label": "Open app", "url": "https://nba-shot-probability.vercel.app/"}
+      ],
+      "summary": "How much does a closing defender change a shot? I modeled 425,719 NBA attempts to estimate scoring chances.",
+      "subtitle": "Website & Statistical Report",
+      "category": "Analytics",
+      "type": "Fire",
+      "headlineMetric": "425,719 Shots Modeled",
+      "tools": ["R", "mgcv", "Binomial GAM", "Statistical Modeling"],
+      "bullets": [
+        "Modeled shot success across 425,719 NBA attempts in R/mgcv, combining shooter effects and defender closing features in a binomial GAM to generate calibrated probabilities for 213,977 held out shots across seasons.",
+        "Benchmarked reciprocal season holdouts against a contextual logistic baseline, improving validation log loss by 2.21% and Brier score by 2.67% while ablation tests confirmed defender closing rate features added predictive value."
+      ]
+    },
+    {
+      "tmNumber": "TM03",
+      "title": "Big Data in Biology Summer Research",
+      "cardTitle": "Brain Gene Expression",
+      "summary": "I compared brain sequencing profiles to identify genes associated with addiction and ranked 35 predictive genes.",
+      "subtitle": "UT Austin College of Natural Sciences",
+      "category": "Research",
+      "type": "Psychic",
+      "headlineMetric": "20,000+ Genes | 88% F1",
+      "tools": ["R", "Python", "SQL", "XGBoost", "ANOVA", "PCA"],
+      "bullets": [
+        "Analyzed 20,000+ gene expression features from brain transcriptomic NGS data in Python and R, applying ANOVA, PCA, and volcano plots to isolate addiction linked biomarkers and pathways.",
+        "Processed 500+ sequencing profiles with SQL and Python, cleaning cohort data and testing group differences before training XGBoost with stratified cross validation to reach 88% F1 and rank 35 predictive genes."
+      ]
+    },
+    {
+      "tmNumber": "TM04",
+      "title": "Brazos Valley Food Bank Supply Chain & Operations Advisory",
+      "cardTitle": "Brazos Valley Food Bank",
+      "summary": "I redesigned warehouse paths, delivery routes, and volunteer instructions for a food bank serving six counties.",
+      "subtitle": "180 Degrees Consulting Engagement",
+      "category": "Supply Chain",
+      "type": "Ground",
+      "headlineMetric": "7M lb Network | 30% Less Walking",
+      "tools": ["Warehouse Slotting", "Route Clustering", "Process Analysis", "Visual SOPs"],
+      "bullets": [
+        "Diagnosed warehouse bottlenecks across a 7 million pound regional food network, recommending ABC slotting and one way lanes projected to cut walking 30% and boost throughput 22%.",
+        "Evaluated 12 months of dispatch logs across 6 counties, designing delivery clusters for 40 partner agencies along Highways 6, 21, and 36 to cut transit mileage 18%.",
+        "Presented no cost recommendations and visual SOPs directly to the Operations Director, cutting average volunteer onboarding time by 80% from 25 to 5 minutes and projecting 15% lower fleet fuel costs."
+      ]
+    },
+    {
+      "tmNumber": "TM05",
+      "title": "Section 232 Pharmaceutical Tariffs",
+      "cardTitle": "Pharma Tariff Model",
+      "links": [
+        {"label": "Research Note", "url": "https://mrk-section232-research.vercel.app/MRK_Section232_Research_Note.pdf"},
+        {"label": "Valuation Model", "url": "https://mrk-section232-research.vercel.app/"}
+      ],
+      "summary": "I modeled tariff exposure for 13 drugmakers and estimated how import duties could affect Merck’s cash flow.",
+      "subtitle": "Research Note & Valuation Model",
+      "category": "Research",
+      "type": "Steel",
+      "headlineMetric": "13 Drugmakers | $1.0B Peak Duty",
+      "tools": ["Excel", "DCF Valuation", "FDA Supply Data", "Policy Analysis"],
+      "bullets": [
+        "Examined Section 232 pharmaceutical tariff exposure across 13 drugmakers, combining FDA supply data and policy analysis to show Merck's modeled terminal rate was 15% rather than the 100% headline tariff.",
+        "Modeled a 10 year US tariff path across 3 periods and 7 origin tiers in Excel, flowing transfer price customs value through COGS and FCFF to estimate $1.0B peak annual duty and 5.1% of pre tariff EBIT in FY2029."
+      ]
+    },
+    {
+      "tmNumber": "TM06",
+      "title": "European Gas & LNG Under Geopolitical Shocks",
+      "cardTitle": "European Gas & LNG",
+      "links": [
+        {"label": "Market Analysis Paper", "url": "https://gas-lng-research.vercel.app/European_Gas_LNG_Research_Paper.pdf"},
+        {"label": "Data Models", "url": "https://gas-lng-research.vercel.app/European_Gas_LNG_Models.pdf"}
+      ],
+      "summary": "I studied 28 years of gas prices to see when geopolitical shocks mattered most. Low storage amplified their impact.",
+      "subtitle": "Market Analysis Paper & Data Models",
+      "category": "Analytics",
+      "type": "Ice",
+      "headlineMetric": "28 Year Panel | 0.57 PR AUC",
+      "tools": ["Time Series VAR", "Classification", "Python", "Market Modeling"],
+      "bullets": [
+        "Determined how geopolitical shocks affected European gas prices across 28 years of market and MIT economic data, finding little standalone effect but 65% higher prices under tight inventory reversing within 12 months.",
+        "Trained a walk forward classifier on 17 features across 340 months with a purge gap, reaching 0.57 PR AUC vs. a 0.11 base rate and measuring a $22.67/MMBtu Europe Asia LNG premium in 2022 peaking at $48.83.",
+        "Constructed a 28 year monthly panel of TTF and JKM front month settlements with EU storage and 12 hand coded shocks, then ran a 2 variable VAR with 3 lags over a 24 month horizon to trace shock decay within 4 quarters."
+      ]
+    },
+    {
+      "tmNumber": "TM07",
+      "title": "Beats by Dre Market Analysis & Research Project",
+      "cardTitle": "Beats by Dre Research",
+      "summary": "I surveyed potential speaker buyers to learn which features mattered most and recommend pricing and positioning.",
+      "subtitle": "Consumer Insights & Go To Market Strategy",
+      "category": "Product",
+      "type": "Normal",
+      "headlineMetric": "500+ Surveyed | 5+ Personas",
+      "tools": ["Survey Analytics", "Hypothesis Testing", "AIDA Funnel", "GTM Strategy"],
+      "bullets": [
+        "Surveyed 500+ potential wireless speaker customers in Google Forms, ranking 4+ product features and identifying sound quality, battery life, and connectivity as leading requirements for a new speaker model.",
+        "Segmented 200+ survey responses by age, price, and purchase channel using descriptive statistics, correlation, and hypothesis tests, identifying ages 35 to 54 as the highest intent group for $100 to $200+ positioning.",
+        "Mapped 4 AIDA stages and 5+ customer personas from survey findings, translating feature, price, and channel preferences into product positioning and GTM recommendations presented to the project team."
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "badgeName": "Product Builder Badge",
+      "org": "Product@TAMU",
+      "logo": "/sprites/resume/product-tamu.webp",
+      "summary": "I led six engineers and designers to build AggieCourse AI, cutting the time students spent planning schedules by 60%.",
+      "role": "Technical Product Management Team Lead",
+      "location": "College Station, Texas",
+      "timeframe": "August 2025 to Present",
+      "headlineMetric": "60% Faster Scheduling | 30+ Trained",
+      "bullets": [
+        "Led 6 engineers and designers to deploy AggieCourse AI across 4 sprints, managing PRD and API specs to align frontend and backend delivery while reducing student scheduling time by 60% and preserving course preferences.",
+        "Taught 30+ members to use Jira, Figma, and Miro across 4 hands on workshops per semester while coordinating 5 company PM representatives for member meetings and Q&As."
+      ]
+    },
+    {
+      "badgeName": "Supply Chain Guild Badge",
+      "org": "Aggie Supply Chain Professionals",
+      "logo": "/sprites/resume/ascp.webp",
+      "summary": "I organized career events connecting 150+ students with 35+ employers and used member feedback to shape our workshops.",
+      "role": "Vice President of Member Development",
+      "location": "College Station, Texas",
+      "timeframe": "August 2025 to Present",
+      "headlineMetric": "35+ Employers | 150+ Students",
+      "bullets": [
+        "Facilitated 4 professional development workshops per semester with 15+ corporate recruiters across tech, consulting, and logistics, leading resume reviews and mock interviews that helped 10+ members secure offers.",
+        "Synthesized 200+ member survey responses in Excel to overhaul workshop topics and speaker selection, sustaining an 80%+ repeat attendance rate.",
+        "Coordinated supply chain career fairs and networking nights with 35+ corporate employers, managing employer outreach, room logistics, and communications for 150+ attending students."
+      ]
+    }
+  ],
+  "skills": {
+    "analyticsAndTech": ["Python", "SQL", "R", "Power BI (DAX)", "Tableau", "Excel (VBA & Power Query)", "SQLite", "pandas", "NumPy", "XGBoost", "Linear Programming"],
+    "supplyChainAndProduct": ["SAP S/4HANA", "Jira", "Figma", "Miro", "Agile Delivery", "Risk Management", "Demand Planning", "A/B Testing"],
+    "aiAndCloud": ["Claude API", "LangChain", "E2B", "AWS", "Microsoft Copilot"]
+  },
+  "organizations": ["Perplexity AI Campus Partner", "Delta Sigma Pi", "180 Degrees Consulting"],
+  "interests": ["Pickup Basketball", "PC Building", "Pokémon Strategy", "Scuba Diving", "Streetwear"]
+}

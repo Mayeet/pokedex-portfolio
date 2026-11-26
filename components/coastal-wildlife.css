@@ -1,0 +1,33 @@
+.coastal-wildlife {position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.wild-route {position:absolute;left:0;width:var(--size);height:var(--size);image-rendering:pixelated}
+.wild-facing,.wild-bob,.wild-art {display:block;width:100%;height:100%}
+.wild-art {background:var(--art) center bottom / contain no-repeat}
+.lapras {bottom:15%;--size:clamp(48px,7vw,84px)}
+.lapras .wild-bob {clip-path:inset(0 0 15%)}
+.magikarp {bottom:12%;--size:clamp(30px,4vw,52px)}
+.wild-route.drifloon {left:68%;right:auto;--route-width:30vw;top:17%;--size:clamp(32px,5vw,63px)}
+.volbeat,.illumise {--size:clamp(28px,3.5vw,46px)}
+.volbeat {bottom:4%}.illumise {bottom:1%}
+.landscape:not([data-palette=sunset]) .drifloon,.landscape:not([data-palette=night]) :is(.volbeat,.illumise) {display:none}
+.wild-wake {position:absolute;bottom:13%;left:50%;width:60%;height:4px;border-radius:50%;border:2px solid #daf7ff}
+.drifloon .wild-wake {display:none}
+:is(.volbeat,.illumise) .wild-wake {bottom:31%;width:4px;height:4px;background:#fff8aa;border:0;box-shadow:0 0 7px 2px #f1ff97}
+
+/* Offset water and grass territories so nearby species never share a turnaround. */
+.wild-route.lapras {left:2%;--route-width:34vw}
+.wild-route.magikarp {left:55%;--route-width:27vw}
+.wild-route.volbeat {left:25%;--route-width:23vw}
+.wild-route.illumise {left:77%;--route-width:22vw}
+.sinnoh .device {z-index:1}
+.wild-route {pointer-events:auto;border:0;background:transparent;padding:0;cursor:pointer}
+.wild-route:focus-visible {outline:2px dashed white}
+.repel-switch {position:absolute;top:12px;right:54px;z-index:2;background:#334662;color:white;border:2px solid #70849a;padding:4px 8px;border-radius:5px;font:14px var(--pixel)}
+.landscape[data-repel=true] :is(.coastal-wildlife,.sky-event){display:none}
+.lapras .wild-facing:after {content:"";position:absolute;top:85%;left:0;width:100%;height:23%;background:var(--art) center/100% 300%;transform:scaleY(-1);opacity:.29;mask-image:repeating-linear-gradient(transparent 0 2px,black 2px 4px);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.lapras .wild-facing:after{background-image:var(--still)}}
+.habitat-tabs {display:flex;gap:5px;margin-bottom:6px}.habitat-tabs button {padding:3px 8px;border:1px solid #526d76}.habitat-tabs [aria-pressed=true]{background:#ffe097}
+.touch-actions .party-select {position:absolute;left:3%;top:0;width:94%;height:20%;font:inherit;font-size:2cqw;background:#eff8d6}
+.touch-actions:has(.party-select) button:first-of-type {top:24%}
+.touch-actions:has(.party-select) button:nth-of-type(2){top:48%}
+.shot-court svg.shot-map {height:clamp(90px,26cqw,148px);cursor:crosshair}
+.landscape[data-repel=true] * {animation-play-state:paused}

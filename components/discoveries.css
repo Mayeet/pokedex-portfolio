@@ -1,0 +1,40 @@
+.log-link { justify-self:center; cursor:pointer; margin:2px 0 4px; text-decoration:underline; font:inherit }
+.trainer-log { width:100%; overflow:auto; padding:4%; background:#cbe2f4; color:#203651; font-family:var(--pixel) }
+.trainer-log h2 { margin:0 0 .4em }
+.log-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; margin-bottom:.8em }
+.log-grid>div { display:grid; justify-items:center; align-content:start; text-align:center; gap:3px; background:#e7f2fa; padding:4px }
+.log-grid img { width:clamp(30px,8cqw,64px); height:auto; image-rendering:pixelated }
+.log-grid img[data-seen=false] { filter:brightness(0); opacity:.65 }
+.log-grid time,.log-grid small { font-size:.82em }
+.log-grid svg { width:1.6em; height:1.6em; color:#748392 }
+.log-grid [data-earned=true] svg { fill:#ffd461; color:#895e20 }
+.project-cover.first-scan { position:relative; overflow:hidden }
+.first-scan:after { content:""; position:absolute; inset:0 0 auto; height:3px; background:#a6fff3; box-shadow:0 0 5px #43eacf; animation:project-sweep .85s ease-out both; pointer-events:none }
+.first-scan+.project-meta h2 { animation:entry-glow .85s ease-out }
+@keyframes project-sweep { from { top:0 } 95% { opacity:.9 } to { top:100%;opacity:0 } }
+@keyframes entry-glow { from { text-shadow:0 0 6px #42d5d0 } }
+.sky-event { position:absolute; inset:0; overflow:hidden; pointer-events:none }
+.sky-event i { position:absolute; top:12%; left:6%; width:7px; height:4px; background:#85a949; opacity:0; animation:sky-leaf 43s linear infinite }
+.sky-event i:nth-child(2) { margin:16px; animation-delay:1s }
+.sky-event i:nth-child(3) { margin:30px; animation-delay:1.6s }
+@keyframes sky-leaf { 0%,78% { opacity:0 } 79% { opacity:.85 } 86% { transform:translate(13vw,5vh) rotate(85deg) } 97% { opacity:.7 } 100% { opacity:0;transform:translate(34vw,15vh) rotate(210deg) } }
+[data-palette=night] .sky-event i { left:62%; top:4%; width:27px; height:2px; background:linear-gradient(to right,#fff,transparent); animation:sky-meteor 37s linear infinite }
+[data-palette=night] .sky-event i~i { display:none }
+@keyframes sky-meteor { 0%,95% { opacity:0;transform:rotate(-26deg) } 96% { opacity:1 } 100% { opacity:0;transform:translate(-22vw,10vw) rotate(-26deg) } }
+.device[data-on=false]>:not(.closed-cover),.device[data-on=false]:before { visibility:hidden }
+.closed-cover { position:absolute; top:51%; left:4%; width:92%; height:44%; display:grid; justify-content:center; align-content:center; justify-items:center; gap:.35em; cursor:pointer; border:4px solid #821325; border-radius:12% 8% 12% 9%; color:#ffeddd; background:linear-gradient(155deg,#ff5666,#d71e35 48%,#ad172b); box-shadow:inset 0 3px #ff9ca6,inset -5px -6px #a71727,0 6px #611525; font:700 clamp(14px,4cqw,30px) var(--pixel); transform-origin:center top; animation:fold-shut .42s ease-out both }
+.closed-cover i { width:1.6em; height:1.6em; border-radius:50%; background:linear-gradient(#ea3643 44%,#382731 44% 56%,#f7f0dd 56%); border:3px solid #382731 }
+.closed-cover small { font-size:.6em }
+@keyframes fold-shut { from { transform:perspective(600px) rotateX(170deg) } to { transform:perspective(600px) rotateX(0) } }
+@media(prefers-reduced-motion:reduce) { .first-scan:after,.sky-event { display:none } }
+.trainer-destinations {display:flex;justify-content:space-evenly;gap:4px}
+.field-activity {width:100%;padding:4%;overflow:auto;background:#dfefd4;color:#213d39;font-family:var(--pixel)}
+.field-activity h2,.field-activity h3,.field-activity p {margin:.3em 0}
+.field-activity label,.field-activity output {display:block;margin:.5em 0}
+.field-activity input[type=range],.field-activity meter {display:block;width:95%;accent-color:#267d73}
+.field-activity output {background:#fbf8e6;border:2px solid #65847b;padding:.4em}
+.route-map {position:relative;width:100%;aspect-ratio:2.5;background:repeating-linear-gradient(0deg,#85ced5 0 10px,#94d9dd 10px 12px);border:2px solid #466e75}
+.route-map svg {width:100%;height:100%}
+.route-map button {position:absolute;transform:translate(-50%,-50%);background:#fff8d9;border:2px solid #54746c;padding:.18em .3em;font:inherit;white-space:nowrap;cursor:pointer}
+.route-map button[aria-pressed=true] {background:#ffdf79;border-color:#874531}
+.shot-court svg {display:block;width:100%;height:clamp(54px,13cqw,94px);margin:.25em 0;background:#b8dbc9}
