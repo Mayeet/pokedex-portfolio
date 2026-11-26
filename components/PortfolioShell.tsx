@@ -15,7 +15,7 @@ const tabs=["info","stats","projects","resume","contact"] as const;
 export type DexTab=typeof tabs[number];
 function readTab():DexTab{
  if(location.pathname.replace(/\/$/,"")==="/projects")return "projects";
- return tabs.find(t=>t===new URLSearchParams(location.search).get("tab"))??"resume";
+ return tabs.find(t=>t===new URLSearchParams(location.search).get("tab"))??"info";
 }
 function subscribe(update:()=>void){window.addEventListener("popstate",update);window.addEventListener("dexnav",update);return ()=>{window.removeEventListener("popstate",update);window.removeEventListener("dexnav",update)}}
 function navigate(tab:DexTab){
