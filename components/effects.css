@@ -59,4 +59,13 @@
 .trainer-links button{display:grid;place-items:center;width:max(23px,10%);aspect-ratio:1;border:1px solid #577ca6;border-radius:5px;background:linear-gradient(#a4c9ec,#77a5d8);box-shadow:inset 0 0 0 1px #c9e0f2;color:white}
 .trainer-links button:hover{background:#477eb7}
 .copy-notice:not(:empty){position:absolute;bottom:16%;left:50%;transform:translateX(-50%);padding:3px 7px;color:white;background:#274a63;border:2px solid #bddcf4;border-radius:5px}
-@media(prefers-reduced-motion:reduce){.sinnoh *,.sinnoh *:before,.sinnoh *:after{animation:none!important;transition:none!important}.device[data-on=true] .lcd:after,.sparkle-ring{display:none}.device .dpad{transform:none}}
+.landscape[data-motion=off] *,
+.landscape[data-motion=off] *::before,
+.landscape[data-motion=off] *::after {
+  animation:none !important;
+  transition:none !important;
+}
+.landscape[data-motion=off] :is(.sky-event,.wild-sparks,.wind-band,.sea-giant) { display:none }
+@media(prefers-reduced-motion:reduce){
+  .device *, .device *::before, .device *::after {animation:none!important;transition:none!important}
+  .device[data-on=true] .lcd:after,.sparkle-ring{display:none}.device .dpad{transform:none}}

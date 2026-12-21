@@ -26,7 +26,7 @@
 .closed-cover i { width:1.6em; height:1.6em; border-radius:50%; background:linear-gradient(#ea3643 44%,#382731 44% 56%,#f7f0dd 56%); border:3px solid #382731 }
 .closed-cover small { font-size:.6em }
 @keyframes fold-shut { from { transform:perspective(600px) rotateX(170deg) } to { transform:perspective(600px) rotateX(0) } }
-@media(prefers-reduced-motion:reduce) { .first-scan:after,.sky-event { display:none } }
+@media(prefers-reduced-motion:reduce) { .first-scan:after { display:none } }
 .trainer-destinations {display:flex;justify-content:space-evenly;gap:4px}
 .field-activity {width:100%;padding:4%;overflow:auto;background:#dfefd4;color:#213d39;font-family:var(--pixel)}
 .field-activity h2,.field-activity h3,.field-activity p {margin:.3em 0}

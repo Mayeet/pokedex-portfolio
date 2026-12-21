@@ -2,16 +2,20 @@
 .wild-route {position:absolute;left:0;width:var(--size);height:var(--size);image-rendering:pixelated}
 .wild-facing,.wild-bob,.wild-art {display:block;width:100%;height:100%}
 .wild-art {background:var(--art) center bottom / contain no-repeat}
-@media (prefers-reduced-motion:reduce) {
-  .wild-route .wild-art {background-image:var(--still)}
-}
+/* Park each species in a different open area when motion is disabled. */
+.landscape[data-motion=off] .wild-route { --art:var(--still) !important }
+.landscape[data-motion=off] .lapras { left:6% }
+.landscape[data-motion=off] .magikarp { left:76% }
+.landscape[data-motion=off] .volbeat { left:19% }
+.landscape[data-motion=off] .illumise { left:87% }
+.landscape[data-motion=off] .drifloon { left:8% }
 .lapras {bottom:15%;--size:clamp(48px,7vw,84px)}
 .lapras .wild-bob {clip-path:inset(0 0 15%)}
 .magikarp {bottom:12%;--size:clamp(30px,4vw,52px)}
 .wild-route.drifloon {
   left:2%;
   top:1.5svh;
-  --route-width:calc(96vw - 154px);
+  --route-width:calc(96vw - 225px);
   --size:clamp(30px,6svh,62px);
 }
 .wild-route.drifloon .wild-bob { --swell:2svh }
@@ -33,7 +37,6 @@
 .repel-switch {position:absolute;top:12px;right:54px;z-index:2;background:#334662;color:white;border:2px solid #70849a;padding:4px 8px;border-radius:5px;font:14px var(--pixel)}
 .landscape[data-repel=true] .coastal-wildlife{display:none}
 .lapras .wild-facing:after {content:"";position:absolute;top:85%;left:0;width:100%;height:23%;background:var(--art) center/100% 300%;transform:scaleY(-1);opacity:.29;mask-image:repeating-linear-gradient(transparent 0 2px,black 2px 4px);pointer-events:none}
-@media(prefers-reduced-motion:reduce){.lapras .wild-facing:after{background-image:var(--still)}}
 .habitat-tabs {display:flex;gap:5px;margin-bottom:6px}.habitat-tabs button {padding:3px 8px;border:1px solid #526d76}.habitat-tabs [aria-pressed=true]{background:#ffe097}
 .touch-actions .party-select {position:absolute;left:3%;top:0;width:94%;height:20%;font:inherit;font-size:2cqw;background:#eff8d6}
 .touch-actions:has(.party-select) button:first-of-type {top:24%}
@@ -44,7 +47,7 @@
 @media (max-aspect-ratio: 1/1) {
   .wild-route.drifloon {
     left:4%;
-    --route-width:min(53vw, calc(96vw - 166px));
+    --route-width:min(53vw, calc(96vw - 235px));
     top:2svh;
     --size:clamp(28px,5vw,42px);
   }
@@ -52,10 +55,11 @@
   .wild-route.lapras { left:1%; --route-width:95vw; bottom:15% }
   .wild-route.magikarp { left:3%; --route-width:81vw; bottom:11% }
   .wild-route.volbeat { left:3%; --route-width:41vw }
+  .landscape[data-motion=off] .magikarp { left:67% }
   .wild-route.illumise { left:57%; --route-width:40vw; bottom:3% }
 }
 
-@media (max-aspect-ratio: 1/1) and (prefers-reduced-motion:no-preference) {
+@media (max-aspect-ratio: 1/1) {
   .wild-route, .wild-facing { animation-delay:var(--compact-phase,var(--phase)) }
   .wild-route { animation-duration:var(--compact-leg) }
   .wild-facing { animation-duration:calc(var(--compact-leg) * 2) }

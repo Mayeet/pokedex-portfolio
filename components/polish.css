@@ -1,5 +1,7 @@
 .sky-tools{position:absolute;z-index:3;top:max(9px,env(safe-area-inset-top));right:max(9px,env(safe-area-inset-right));display:flex;align-items:center;gap:4px;padding:4px;border-radius:9px;background:#253c50c9;box-shadow:0 2px 0 #18314777}
 .sky-tools button{position:static;display:grid;place-items:center;min-width:32px;width:auto;height:32px;aspect-ratio:auto;border:1px solid #87959b;border-radius:5px;background:#30495e;color:#fff;box-shadow:inset 0 1px #ffffff35;padding:0 7px;font:14px var(--pixel)}
+.sky-tools .motion-switch { min-width:70px; cursor:pointer }
+.sky-tools .motion-switch[aria-pressed=false] { color:#ffdf91 }
 .sky-tools button:hover,.sky-tools button:focus-visible{background:#48687b}.sky-tools svg{width:18px;height:18px}
 .entry-types .type-badge{font-size:clamp(10px,1.9cqw,13px);line-height:1.05;padding:2px 4px}.entry-types{row-gap:2px}
 .entry-photo{background:#d8eacb;isolation:isolate}.entry-photo:before{content:"";position:absolute;bottom:4%;left:31%;width:38%;height:5%;border-radius:50%;background:#32443855;box-shadow:0 1px 2px #39443c33}
@@ -35,7 +37,7 @@
 .trainer-ball{position:absolute;left:68%;top:25%;width:12%;aspect-ratio:1;border-radius:50%;border:1px solid #4e2e29;background:linear-gradient(80deg,transparent 42%,#57352d 43% 50%,transparent 52%),linear-gradient(15deg,#de782d 45%,#663a2a 46% 51%,#ed9541 52%);animation:jersey-dribble 5s infinite}
 @keyframes jersey-dribble{0%,10%,29%,48%,100%{transform:none}20%,39%{transform:translateY(450%) scaleY(.89)}}
 .fab-floor{padding:5px;border:1px solid #6c9289;background:#e5f0df}.fab-floor summary{display:list-item;position:static;font:inherit;height:auto;text-align:left;cursor:pointer;background:transparent}.fab-floor label,.fab-floor input,.fab-floor output{display:block;width:100%}.wafer-line{display:flex;align-items:center;gap:2px;height:24px;background:#b8cdca;overflow:hidden}.wafer-line i{width:8px;height:8px;border-radius:50%;background:#637caa;border:1px solid #fff}.wafer-line b{padding:3px;background:#396568;color:white;font-size:10px}.moving-wafer{animation:wafer-out 1.6s linear infinite}@keyframes wafer-out{to{transform:translateX(32px);opacity:.2}}
-@media(prefers-reduced-motion:reduce){.wild-sparks,.sea-giant,.wind-band{display:none}}
+
 @media(max-width:600px){
   .top-lcd[data-entry=true] .screen-body{grid-template-rows:minmax(0,2.15fr) minmax(0,1fr)}
   .entry-top{grid-template-columns:36% minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:2%;padding:1%}

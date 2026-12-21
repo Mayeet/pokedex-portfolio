@@ -235,20 +235,13 @@ nav a[aria-current],nav a:hover {color:var(--accent)}
 @keyframes habitat-hop {0%,100% {transform:translateY(0)} 50% {transform:translateY(-7px)}}
 @keyframes habitat-breach {0%,60%,100% {transform:translateY(3px) rotate(-5deg)} 80% {transform:translateY(-22px) rotate(12deg)}}
 @keyframes habitat-ripple {from {opacity:.35;transform:scaleX(.65)} to {opacity:.95;transform:scaleX(1.22)}}
-@media(prefers-reduced-motion:no-preference) {
-  .wild-route,.flyby-path {animation:habitat-cross var(--leg) linear var(--phase) infinite alternate}
-  .wild-route:is(.volbeat,.illumise) {animation-name:habitat-patrol}
-  .wild-facing,.flyby-facing {animation:habitat-face calc(var(--leg) * 2) steps(1,end) var(--phase) infinite}
-  .flyby-bob,.drifloon .wild-bob {animation:habitat-soar 4.7s ease-in-out var(--phase) infinite alternate}
-  [data-sky=day] .flyby-bob {--swell:5svh;animation-duration:3.2s}
-  .drifloon .wild-bob {--swell:13svh}
-  .lapras .wild-bob {--swell:4px;animation:habitat-soar 1.6s ease-in-out infinite alternate}
-  .magikarp .wild-bob {animation:habitat-breach 3.2s ease-in-out infinite}
-  :is(.volbeat,.illumise) .wild-bob {animation:habitat-hop 1.1s ease-in-out var(--phase) infinite}
-  .wild-wake {animation:habitat-ripple 1.4s ease-in-out var(--phase) infinite alternate}
-}
-@media(prefers-reduced-motion:reduce) {
-  .wild-art {background-image:var(--still)}
-  .lapras,.volbeat,.flyby-path {left:5%}
-  .magikarp,.drifloon,.illumise {left:auto;right:6%}
-}
+.wild-route,.flyby-path {animation:habitat-cross var(--leg) linear var(--phase) infinite alternate}
+.wild-route:is(.volbeat,.illumise) {animation-name:habitat-patrol}
+.wild-facing,.flyby-facing {animation:habitat-face calc(var(--leg) * 2) steps(1,end) var(--phase) infinite}
+.flyby-bob,.drifloon .wild-bob {animation:habitat-soar 4.7s ease-in-out var(--phase) infinite alternate}
+[data-sky=day] .flyby-bob {--swell:5svh;animation-duration:3.2s}
+.drifloon .wild-bob {--swell:13svh}
+.lapras .wild-bob {--swell:4px;animation:habitat-soar 1.6s ease-in-out infinite alternate}
+.magikarp .wild-bob {animation:habitat-breach 3.2s ease-in-out infinite}
+:is(.volbeat,.illumise) .wild-bob {animation:habitat-hop 1.1s ease-in-out var(--phase) infinite}
+.wild-wake {animation:habitat-ripple 1.4s ease-in-out var(--phase) infinite alternate}
