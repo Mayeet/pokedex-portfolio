@@ -15,7 +15,7 @@ const e = p.pokedexEntry;
 const card = e.trainerCard;
 const moves = p.experiences.filter(x => x.activeMove);
 const roles = [...p.experiences, ...p.leadership];
-export const counts = {info:2,stats:4,projects:p.projects.length,resume:roles.length,contact:3};
+export const counts = {info:2,stats:4,projects:p.projects.length+1,resume:roles.length+1,contact:3};
 const startDate = new Date(card.started);
 const startedLabel = startDate.toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
 
@@ -109,28 +109,21 @@ function RecordPanel({ artwork, title, subtitle, facts, summary, children }: {
 }
 function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
  const project=p.projects[page];
- const [demo,setDemo]=useState(false);
  const details=useRef<HTMLDetailsElement>(null);
  const cover = useRef<HTMLDivElement>(null);
  useEffect(() => { if (discover("scan."+project.tmNumber)) cover.current?.classList.add("first-scan"); }, [project.tmNumber]);
  const Icon=({Optimization:SlidersHorizontal,Analytics:ChartColumn,Research:Microscope,"Supply Chain":Package,Product:Layers})[project.category]??Layers;
- if(demo)return <ProjectDemo code={project.tmNumber} back={()=>setDemo(false)}/>;
  return <article className="project-card">
    <div className="project-overview">
      <div ref={cover} className="project-cover" data-category={project.category}>
        <small>{project.tmNumber} · {project.category}</small>
-       {project.thumbnail
-         ? <Image {...project.thumbnail} unoptimized className="project-thumbnail" alt={project.cardTitle + " screenshot"}/>
-         : <Icon aria-hidden="true"/>}
+       <Icon aria-hidden="true"/>
        <strong>{project.headlineMetric}</strong>
      </div>
      <div className="project-meta">
        <h2><PixelBall/> {String(page+1).padStart(3,"0")} {project.cardTitle === "NutrientOptimizer" ? <>Nutrient<wbr/>Optimizer</> : project.cardTitle}</h2>
        <Chips items={project.tools}/>
-       {["TM01","TM02","TM05"].includes(project.tmNumber) && <button className="project-view" onClick={()=>setDemo(true)}>Play demo</button>}
-       {project.links ? <div className="project-links">
-         {project.links.map(link => <a className="project-view" key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
-       </div> : <button className="project-view" onClick={() => openDetails(details)}>View Project</button>}
+       <button className="project-view" onClick={() => openDetails(details)}>View Project</button>
      </div>
    </div>
    <SummaryDetails badge="project" details={details} summary={project.summary} label="Full project description">
@@ -139,6 +132,25 @@ function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
        <Bullets items={project.bullets}/>
        <div className="jumps" aria-label="Select project">{p.projects.map((x,i)=><button key={x.tmNumber} aria-label={x.title} aria-pressed={i===page} onClick={()=>jump(i)}>{String(i+1).padStart(2,"0")}</button>)}</div>
    </SummaryDetails>
+ </article>;
+}
+function DemoLibrary() {
+ const [demo,setDemo]=useState<string | null>(null);
+ if(demo) return <ProjectDemo code={demo} back={()=>setDemo(null)}/>;
+ return <article className="record-copy" tabIndex={0} aria-label="Interactive demo library">
+   <h2>Interactive demos</h2>
+   <p>Explore earlier interactive experiments.</p>
+   <div className="demo-library">
+     <button className="project-view" onClick={()=>setDemo("TM01")}>Nutrient Optimizer · Meal demo</button>
+     <button className="project-view" onClick={()=>setDemo("TM02")}>NBA Shot Probability · Shot lab</button>
+     <button className="project-view" onClick={()=>setDemo("TM05")}>Section 232 · Duty lab</button>
+   </div>
+   <p>Full projects</p>
+   <div className="demo-library">
+     <a className="project-view" href="https://nutrient-optimizer-mdmdic918-mayeet-7442s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">Nutrient Optimizer</a>
+     <a className="project-view" href="https://nba-shot-probability.vercel.app/" target="_blank" rel="noopener noreferrer">NBA Shot Probability</a>
+     <a className="project-view" href="https://mrk-section232-research.vercel.app/" target="_blank" rel="noopener noreferrer">Section 232</a>
+   </div>
  </article>;
 }
 export default function DexPages({tab,page,jump,shiny,toggle,openStats}:{openStats:()=>void;tab:DexTab;page:number;jump:(n:number)=>void;shiny:boolean;toggle:()=>void}){
@@ -170,8 +182,17 @@ export default function DexPages({tab,page,jump,shiny,toggle,openStats}:{openSta
   if(page===2)return <><div className="move-box">{moves.map((m,i)=><button key={m.slot} aria-pressed={i===move} onClick={()=>selectMove(i)}><b>{m.moveName}</b><TypeBadge type={m.type}/><small>{m.category} · {m.power}</small></button>)}</div><div className="dialog"><b>{moves[move].company}</b><p>{moves[move].moveStory}</p></div></>;
   return <><div className="statbox">{p.baseStats.map((s,i)=><button key={s.stat} aria-pressed={stat===i} onClick={()=>selectStat(i)}><b>{s.stat}</b><span>{s.label}</span><strong>{s.value}</strong><i><em style={{animationDelay:i*55+"ms",width:s.value+"%",background:s.value>=95?"#23CD5E":s.value>=85?"#a0e515":s.value>=70?"#ffdd57":"#ff7f0f"}}/></i></button>)}<b>Total · {p.baseStats.reduce((n,s)=>n+s.value,0)}</b></div><div className="dialog">{p.baseStats[stat].proof}</div></>;
  }
- if(tab==="projects")return <ProjectCard key={page} page={page} jump={jump}/>;
+ if(tab==="projects")return page===p.projects.length ? <DemoLibrary/> : <ProjectCard key={page} page={page} jump={jump}/>;
  if(tab==="resume"){
+  if(page===roles.length) return <article className="record-copy" tabIndex={0} aria-label="Education, skills and certifications">
+   <h2>Education</h2><p>{e.education}<br/>{e.degree}<br/>{e.graduation}<br/>{e.majorGpa} · {e.gpa}<br/>Minor: {e.minor}</p>
+   <p><b>Coursework</b> · {e.coursework.join(", ")}</p>
+   <h3>Product</h3><p>{p.skills.product.join(", ")}</p>
+   <h3>Supply chain</h3><p>{p.skills.supplyChain.join(", ")}</p>
+   <h3>Tools</h3><p>{p.skills.tools.join(", ")}</p>
+   <h3>Certifications</h3><Bullets items={p.skills.certifications}/>
+   <h3>Interests</h3><p>{p.interests.join(", ")}</p>
+  </article>;
   const r=roles[page], org="org" in r?r.org:r.company;
   const [current, upcoming]=r.timeframe.split(" | ");
   const [from,to]=current.split(" to ");
@@ -180,8 +201,7 @@ export default function DexPages({tab,page,jump,shiny,toggle,openStats}:{openSta
   return <RecordPanel summary={r.summary} artwork={<Image src={r.logo} alt={label + " logo"} width={160} height={160} unoptimized className="resume-logo"/>}
     title={String(page+1).padStart(3,"0")+" "+label} subtitle={r.role.split(" (")[0]}
     facts={<dl>{[["FROM",from],["TO",to]].map(([k,v])=><div key={k}><dt>{k}:</dt><dd>{shortDate(v)}</dd></div>)}</dl>}>
-    {org.includes("NXP") && <FabFloor/>}<Bullets items={r.bullets}/>{upcoming&&<p>{upcoming}</p>}{"tools" in r&&<Chips items={r.tools}/>}
-    {page === roles.length - 1 && <><h3>Certifications</h3><Bullets items={p.skills.certifications}/></>}
+    <p>{r.location}</p>{org.includes("NXP") && <FabFloor/>}<Bullets items={r.bullets}/>{upcoming&&<p>{upcoming}</p>}{"tools" in r&&<Chips items={r.tools}/>}
   </RecordPanel>;
  }
  if(page===1)return <TrainerLog/>;
