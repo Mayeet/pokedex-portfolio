@@ -21,7 +21,7 @@ type Visit = { name: EventName; shiny: boolean };
 const rotations: Record<Palette, EventName[]> = {
   day: ["gull", "koi", "leaves", "hare", "sail", "wren", "shadow", "koi", "whale", "wind", "hare", "rain"],
   sunset: ["wren", "hare", "wind", "koi", "sail", "gull", "leaves", "whale", "hare", "shadow", "koi", "rain"],
-  night: ["ray", "meteor", "hare", "fireflies", "koi", "sail", "meteor", "whale", "wind", "ray", "fireflies", "rain"],
+  night: ["ray", "meteor", "wind", "fireflies", "whale", "rain", "meteor", "ray", "fireflies"],
 };
 
 function isVisitor(name: EventName): name is Visitor {
@@ -79,7 +79,7 @@ export default function CoastVisits({ palette, repel }: { palette: Palette; repe
 
     // One timer alternates a single mounted event with a short clear interval.
     function arrive() {
-      const rare = performance.now() >= rareAt;
+      const rare = palette === "day" && performance.now() >= rareAt;
       const name = rare ? "hedgehog" : rotation[index++ % rotation.length];
       if (rare) rareAt = performance.now() + 300000;
       setVisit({ name, shiny: isVisitor(name) && Math.random() < 1 / 16 });

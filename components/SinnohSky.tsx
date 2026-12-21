@@ -53,7 +53,7 @@ export default function SinnohSky({children}:{children:React.ReactNode}) {
       <div className="cloud-layer distant"/><div className="cloud-layer near"/>
       <div className="ocean-coast"/><div className="wave-glints"/><div className="grass-tufts"/>
       {motion.enabled && <CoastVisits key={palette} palette={palette} repel={repel}/>}
-      <CoastalWildlife/>{!repel && <FishingSpot/>}
+      <CoastalWildlife key={palette} palette={palette} motion={motion.enabled}/>{!repel && <FishingSpot/>}
     </div>
     <div className="sky-tools" role="group" aria-label="Sky controls">
     {children}

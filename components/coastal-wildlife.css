@@ -21,7 +21,15 @@
 .wild-route.drifloon .wild-bob { --swell:2svh }
 .volbeat,.illumise {--size:clamp(28px,3.5vw,46px)}
 .volbeat {bottom:4%}.illumise {bottom:1%}
-[data-palette=day] .illumise, [data-palette=sunset] .volbeat { display:none }
+/* Give passing visitors their own stretch of water, sky or grass. */
+.coastal-wildlife { transition:opacity .35s }
+.coast-visit:is([data-event=koi],[data-event=whale],[data-event=sail]) + .coastal-wildlife:has(.lapras,.magikarp),
+.coast-visit:is([data-event=gull],[data-event=wren]) + .coastal-wildlife:has(.drifloon),
+.coast-visit[data-event=fireflies] + .coastal-wildlife:has(.volbeat,.illumise) {
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .35s, visibility 0s .35s;
+}
 .wild-wake {position:absolute;bottom:13%;left:50%;width:60%;height:4px;border-radius:50%;border:2px solid #daf7ff}
 .drifloon .wild-wake {display:none}
 :is(.volbeat,.illumise) .wild-wake {bottom:31%;width:4px;height:4px;background:#fff8aa;border:0;box-shadow:0 0 7px 2px #f1ff97}

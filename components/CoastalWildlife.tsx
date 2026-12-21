@@ -1,6 +1,7 @@
 import { discover } from "./TrainerLog";
 import { playCue } from "./menuAudio";
-import { useState, type CSSProperties } from "react";
+import type { Palette } from './SinnohSky';
+import { useEffect, useState, type CSSProperties } from "react";
 import "./coastal-wildlife.css";
 
 const residents = [
@@ -9,10 +10,25 @@ const residents = [
   {id:425,name:"drifloon",seconds:21,phase:-16},
   {id:313,name:"volbeat",seconds:12,phase:-3},
   {id:314,name:"illumise",seconds:14,phase:-11}
-];
-export default function CoastalWildlife() {
+] as const;
+
+type Resident = typeof residents[number]["name"];
+const lineups: Record<Palette, Resident[]> = {
+  day: ["lapras", "magikarp"],
+  sunset: ["drifloon", "magikarp", "lapras"],
+  night: ["volbeat", "illumise", "drifloon"],
+};
+
+export default function CoastalWildlife({palette, motion}:{palette: Palette; motion: boolean}) {
+  const lineup = lineups[palette];
+  const [slot, setSlot] = useState(0);
+  useEffect(() => {
+    if (!motion) return;
+    const timer = window.setInterval(() => setSlot(n => (n + 1) % lineup.length), 34000);
+    return () => window.clearInterval(timer);
+  }, [lineup, motion]);
   const [reaction,setReaction]=useState({id:0,n:0});
-  return <div className="coastal-wildlife">{residents.map(({id,name,seconds,phase})=>
+  return <div className="coastal-wildlife">{residents.filter(r => r.name === lineup[slot]).map(({id,name,seconds,phase})=>
     <button type="button" aria-label={"Spot "+name} onClick={()=>{setReaction(r=>({id,n:r.n+1}));discover(String(id));discover("encounter");playCue("sparkle")}} key={id} className={'wild-route '+name} style={{"--leg":seconds+"s","--phase":phase+"s","--art":'url(/coast/'+id+'.gif)',"--still":'url(/coast/'+id+'.png)'} as CSSProperties}>
       <span className="wild-label">{name}</span>{reaction.id===id && <span key={reaction.n} className="wild-sparks" aria-hidden="true">✦</span>}
       <div className="wild-facing"><div className="wild-bob"><i key={reaction.id===id?reaction.n:0} className={"wild-art"+(reaction.id===id?" greeted":"")}/></div><i className="wild-wake"/></div>
