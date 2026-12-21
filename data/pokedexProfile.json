@@ -121,18 +121,26 @@
       "moveStory": "I use customer and supply data to figure out where chip designs lose traction. Those patterns helped me prioritize three features for our roadmap.",
       "company": "NXP Semiconductors",
       "logo": "/sprites/resume/nxp.webp",
-      "summary": "I track supply risks across 50,000+ customer accounts and automate weekly reporting on chip demand and inventory.",
-      "role": "Intern (Incoming Spring 2027 Product Management & Supply Chain Intern)",
+      "summary": "I helped product managers spot supply bottlenecks and cut weekly reporting time by 36%. I’m returning to NXP in spring 2027.",
+      "role": "Product Analytics Intern",
       "location": "Austin, Texas",
-      "timeframe": "September 2026 to Present | Incoming January 2027 to April 2027",
+      "timeframe": "September 2026 to December 2026 | Incoming Product Management & Supply Chain Intern · January to April 2027",
       "type": "Steel",
       "category": "Physical",
       "power": "50K+ Accts",
       "pp": "15/15",
-      "tools": ["SQL", "Power BI", "Jira", "LangChain", "E2B", "Excel"],
+      "tools": [
+        "SQL",
+        "Power BI",
+        "SAP S/4HANA",
+        "LangChain",
+        "Excel",
+        "Jira"
+      ],
       "bullets": [
-        "Directing semiconductor portfolio and supply risk analytics across 50,000+ customer accounts in SQL and Power BI, isolating design win drop offs and supply risks to prioritize 3 roadmap features tracked in Jira.",
-        "Constructing an AI agent with LangChain and E2B code sandboxes to automate weekly POS demand and inventory reporting in Excel and Power BI, cutting manual data prep time by 36%."
+        "Analyzed 50,000+ customer accounts to identify design-win drop-offs and three supply bottlenecks. The findings shaped three roadmap features.",
+        "Automated weekly reporting on demand and inventory for 250+ semiconductor SKUs with LangChain, Excel and Power BI, cutting reporting time by 36%.",
+        "Built a shared readiness tracker for 80+ Smart Home SKUs and 15+ enterprise accounts so product and supply teams could align launches with available capacity."
       ]
     },
     {
@@ -142,18 +150,25 @@
       "moveStory": "I line up the sensor logs from two vessels to see where their readings agree and where they tell different stories.",
       "company": "Triton Autonomy",
       "logo": "/sprites/resume/triton-autonomy.webp",
-      "summary": "I analyze sensor data from two autonomous vessels and size Southeast Asian markets for maritime pilot projects.",
-      "role": "Autonomous Systems Associate (Part Time)",
+      "summary": "I analyze maritime sensor data and model how production volume affects hardware costs and deployment capacity.",
+      "role": "Data Analytics Associate",
       "location": "Hoboken, New Jersey (Remote)",
       "timeframe": "August 2026 to Present",
       "type": "Water",
       "category": "Special",
-      "power": "$6M Seed",
+      "power": "$6M Raise",
       "pp": "15/15",
-      "tools": ["Python", "Excel", "LiDAR", "Radar", "Sonar", "Commercialization"],
+      "tools": [
+        "Python",
+        "Excel",
+        "LiDAR",
+        "Radar",
+        "Sonar",
+        "Commercialization"
+      ],
       "bullets": [
-        "Synthesizing LiDAR, radar, sonar, and telemetry logs in Python and Excel across 2 TritonOS autonomous maritime vessels, assessing sensor fusion performance and false positive rates to inform detection, reliability, and navigation priorities.",
-        "Formulating unit economics models, commercialization roadmaps, and investor materials for a $6M seed raise, sizing defense markets to identify paid maritime pilot opportunities across Southeast Asia."
+        "Built Excel pricing models and pitch materials to support a $6M seed raise and five paid pilots.",
+        "Analyzed LiDAR, radar and sonar logs across two TritonOS platforms in Python to investigate downtime and prioritize mission-planning interface improvements."
       ]
     },
     {
@@ -163,19 +178,25 @@
       "moveStory": "I built a simulator so we could ask what a tariff change would mean for a particular supplier and see how much spending was exposed.",
       "company": "Flex (formerly Flextronics)",
       "logo": "/sprites/resume/flex.webp",
-      "summary": "I built a simulator that identified $44M in tariff exposure and tested how shifting orders could reduce delivery delays.",
-      "role": "Intern",
+      "summary": "I built a simulator that surfaced $44M in tariff exposure across 2,300+ suppliers.",
+      "role": "Supply Chain Management Intern",
       "location": "Austin, Texas",
       "timeframe": "May 2026 to August 2026",
       "type": "Steel",
       "category": "Physical",
       "power": "$44M Risk",
       "pp": "10/10",
-      "tools": ["SAP S/4HANA", "Claude API", "SQL", "Tableau", "Excel"],
+      "tools": [
+        "SAP S/4HANA",
+        "Claude API",
+        "SQL",
+        "Tableau",
+        "Excel"
+      ],
       "bullets": [
-        "Built an AI supplier risk simulator across 2,300+ suppliers in 63 countries using live market and geopolitical feeds via Claude API, uncovering $44M in tariff exposure across 85% of tracked spend.",
-        "Detected $2.2M in pricing variance across 180 parts by reconciling supplier quotes, purchase orders, and costed BOMs in SAP S/4HANA and Excel, isolating 38 sourcing outliers for renegotiation.",
-        "Simulated order reallocation scenarios in Excel and Tableau against 30 to 60 day ERP lead time baselines, flagging regional bottlenecks to model a 10% reduction in delivery delays."
+        "Combined purchase and financial data with market and geopolitical updates analyzed through the Claude API.",
+        "Identified $2.2M in potential savings by comparing quotes for 180 parts against cost targets with finance and engineering.",
+        "Modeled a 10% reduction in delivery delays by testing supplier reallocations and reviewing lead times and safety stock."
       ]
     },
     {
@@ -185,19 +206,23 @@
       "moveStory": "When a regulation changes, the first thing I want to see is the original wording. I built a tool that links each update back to its source so readers can check it themselves.",
       "company": "Avanon",
       "logo": "/sprites/resume/avanon.webp",
-      "summary": "I built a tool that turns updates from 180+ regulatory sources into cited briefs in under 90 seconds.",
-      "role": "AI Product & Analytics Associate (Part Time)",
+      "summary": "I built workflows that flagged regulatory updates within 90 seconds and helped the team prioritize sales leads.",
+      "role": "AI Product & Growth Associate",
       "location": "Austin, Texas (Remote)",
       "timeframe": "January 2026 to April 2026",
       "type": "Psychic",
       "category": "Special",
-      "power": "$50K+ Rev",
+      "power": "180+ Sources",
       "pp": "15/15",
-      "tools": ["Python", "Agentix", "Semantic Search", "CRM Automation"],
+      "tools": [
+        "Python",
+        "Agentix",
+        "ChromaDB",
+        "Mixpanel"
+      ],
       "bullets": [
-        "Developed an AI compliance platform across 180+ SEC, MiCA, and MAS sources combining semantic retrieval, relevance scoring, and citation checks to produce traceable regulatory updates in under 90 seconds.",
-        "Automated lead scoring, prioritization, and routing in Python on Agentix across 100+ target firms using firmographic and behavioral signals.",
-        "Converted 25% of routed prospects into discovery calls through automated CRM triggers and follow up workflows, closing 15+ clients and generating $50K+ in revenue."
+        "Ranked updates from 180+ sources by relevance to client products and included citations for review.",
+        "Automated lead routing and qualification in Python. Of 100+ target firms, 25% booked discovery calls."
       ]
     },
     {
@@ -206,19 +231,24 @@
       "moveName": "Pipeline Boost",
       "company": "Flexera Global Inc.",
       "logo": "/sprites/resume/flexera-global.webp",
-      "summary": "I analyzed 15,000+ virtual agent sessions to find where customers dropped off and improve how support chats were routed.",
-      "role": "Intern",
+      "summary": "I traced where chatbot users dropped off and sped up the nightly data refresh.",
+      "role": "Data Analyst Intern",
       "location": "Houston, Texas",
       "timeframe": "June 2025 to August 2025",
       "type": "Electric",
       "category": "Special",
       "power": "25% Faster",
       "pp": "20/20",
-      "tools": ["SQL", "Power BI (DAX)", "Python", "DataMorphix PRIME", "ETL"],
+      "tools": [
+        "SQL",
+        "Power BI (DAX)",
+        "Python",
+        "DataMorphix PRIME",
+        "ETL"
+      ],
       "bullets": [
-        "Designed SQL star schemas and Power BI dashboards across 15,000+ virtual agent sessions with DAX measures tracking 50% self service resolution and user funnel drop offs.",
-        "Accelerated a 2+ hour nightly ETL pipeline by 25%, tracing SQL bottlenecks in DataMorphix PRIME and replacing full table refreshes with incremental loads and composite indexes.",
-        "Analyzed session logs and behavioral signals in Python and SQL to refine live routing rules, lifting first contact resolution by 28% and cutting chat abandonment by 31%."
+        "Analyzed 15,000+ sessions in SQL and Power BI. The resulting chatbot redesign lifted self-service resolution from 38% to 50%.",
+        "Cut runtime by 25% on a nightly pipeline that took over two hours by using incremental loads and composite indexes in DataMorphix PRIME."
       ]
     },
     {
@@ -227,7 +257,7 @@
       "moveName": "Freight Audit",
       "company": "Zentech Inc.",
       "logo": "/sprites/resume/zentech.webp",
-      "summary": "I audited $3M+ in procurement spending to trace freight costs and flag reliance on a single supplier.",
+      "summary": "I audited global purchasing data and compared sourcing costs across five fabrication hubs.",
       "role": "Global Supply Chain Management Intern",
       "location": "Houston, Texas",
       "timeframe": "January 2025 to May 2025",
@@ -235,11 +265,15 @@
       "category": "Physical",
       "power": "$3M+ Spend",
       "pp": "15/15",
-      "tools": ["Excel Power Query", "Excel VBA", "Tableau", "Procurement"],
+      "tools": [
+        "Excel Power Query",
+        "Excel VBA",
+        "Tableau",
+        "Procurement"
+      ],
       "bullets": [
-        "Assessed commodity and tariff risks across 5 global fabrication hubs using Excel Power Query and BLS market reports, modeling marine steel and equipment cost escalation for 3 EPC bid scenarios.",
-        "Audited $3M+ in project procurement spend across 4 global business units using Excel VBA and Tableau, isolating unallocated freight cost drivers and a 40% single source supplier concentration risk.",
-        "Expedited 150+ marine equipment purchase orders across US, Middle East, and Asia hubs in Excel, benchmarking vendor lead times to cut delays by 14%."
+        "Found unallocated freight costs in a $3M+ purchasing audit and traced 40% of spend to one business segment using Excel VBA and Tableau.",
+        "Built three Power Query models to compare steel prices, equipment costs and tariffs by location."
       ]
     }
   ],
@@ -248,16 +282,29 @@
       "tmNumber": "TM01",
       "title": "NutrientOptimizer",
       "cardTitle": "NutrientOptimizer",
-      "thumbnail": {"src": "/projects/nutrient-optimizer.webp", "width": 1403, "height": 948},
+      "thumbnail": {
+        "src": "/projects/nutrient-optimizer.webp",
+        "width": 1403,
+        "height": 948
+      },
       "links": [
-        {"label": "Open app", "url": "https://nutrient-optimizer-mdmdic918-mayeet-7442s-projects.vercel.app/"}
+        {
+          "label": "Open app",
+          "url": "https://nutrient-optimizer-mdmdic918-mayeet-7442s-projects.vercel.app/"
+        }
       ],
       "summary": "Find a low-cost mix of foods that meets your nutrient targets. Compare 8,789 foods and see which requirements drive the price.",
       "subtitle": "Optimization Web App",
       "category": "Optimization",
       "type": "Electric",
       "headlineMetric": "8,789 Foods | 290K+ Points",
-      "tools": ["Python", "SQLite", "JavaScript", "Linear Programming", "Vercel"],
+      "tools": [
+        "Python",
+        "SQLite",
+        "JavaScript",
+        "Linear Programming",
+        "Vercel"
+      ],
       "bullets": [
         "Engineered a Vercel diet optimizer in JavaScript with a two phase simplex solver, letting users compare 8,789 foods across 66 constraints and 33 nutrients with budget filters and shareable scenarios.",
         "Integrated a Python/SQLite USDA data pipeline across 290,037 points, using LP duals and 16 point sensitivity curves to explain how 3 binding nutrient constraints drove 90% of optimal daily cost.",
@@ -268,16 +315,28 @@
       "tmNumber": "TM02",
       "title": "NBA Shot Probability Modeling & Defensive Movement Analysis",
       "cardTitle": "NBA Shot Model",
-      "thumbnail": {"src": "/projects/nba-shot-model.webp", "width": 1400, "height": 939},
+      "thumbnail": {
+        "src": "/projects/nba-shot-model.webp",
+        "width": 1400,
+        "height": 939
+      },
       "links": [
-        {"label": "Open app", "url": "https://nba-shot-probability.vercel.app/"}
+        {
+          "label": "Open app",
+          "url": "https://nba-shot-probability.vercel.app/"
+        }
       ],
       "summary": "How much does a closing defender change a shot? I modeled 425,719 NBA attempts to estimate scoring chances.",
       "subtitle": "Website & Statistical Report",
       "category": "Analytics",
       "type": "Fire",
       "headlineMetric": "425,719 Shots Modeled",
-      "tools": ["R", "mgcv", "Binomial GAM", "Statistical Modeling"],
+      "tools": [
+        "R",
+        "mgcv",
+        "Binomial GAM",
+        "Statistical Modeling"
+      ],
       "bullets": [
         "Modeled shot success across 425,719 NBA attempts in R/mgcv, combining shooter effects and defender closing features in a binomial GAM to generate calibrated probabilities for 213,977 held out shots across seasons.",
         "Benchmarked reciprocal season holdouts against a contextual logistic baseline, improving validation log loss by 2.21% and Brier score by 2.67% while ablation tests confirmed defender closing rate features added predictive value."
@@ -292,7 +351,14 @@
       "category": "Research",
       "type": "Psychic",
       "headlineMetric": "20,000+ Genes | 88% F1",
-      "tools": ["R", "Python", "SQL", "XGBoost", "ANOVA", "PCA"],
+      "tools": [
+        "R",
+        "Python",
+        "SQL",
+        "XGBoost",
+        "ANOVA",
+        "PCA"
+      ],
       "bullets": [
         "Analyzed 20,000+ gene expression features from brain transcriptomic NGS data in Python and R, applying ANOVA, PCA, and volcano plots to isolate addiction linked biomarkers and pathways.",
         "Processed 500+ sequencing profiles with SQL and Python, cleaning cohort data and testing group differences before training XGBoost with stratified cross validation to reach 88% F1 and rank 35 predictive genes."
@@ -306,12 +372,17 @@
       "subtitle": "180 Degrees Consulting Engagement",
       "category": "Supply Chain",
       "type": "Ground",
-      "headlineMetric": "7M lb Network | 30% Less Walking",
-      "tools": ["Warehouse Slotting", "Route Clustering", "Process Analysis", "Visual SOPs"],
+      "headlineMetric": "30% Shorter Picks (Projected)",
+      "tools": [
+        "Warehouse Slotting",
+        "Route Clustering",
+        "Process Analysis",
+        "Visual SOPs"
+      ],
       "bullets": [
-        "Diagnosed warehouse bottlenecks across a 7 million pound regional food network, recommending ABC slotting and one way lanes projected to cut walking 30% and boost throughput 22%.",
-        "Evaluated 12 months of dispatch logs across 6 counties, designing delivery clusters for 40 partner agencies along Highways 6, 21, and 36 to cut transit mileage 18%.",
-        "Presented no cost recommendations and visual SOPs directly to the Operations Director, cutting average volunteer onboarding time by 80% from 25 to 5 minutes and projecting 15% lower fleet fuel costs."
+        "Recommended ABC slotting and one-way aisles to reduce picking distance by a projected 30% in a network handling seven million pounds of food.",
+        "Visual instructions cut volunteer onboarding from 25 minutes to five.",
+        "Clustered routes for 40 partner pantries across six counties. The model projected 18% fewer miles and 15% lower fuel costs."
       ]
     },
     {
@@ -319,15 +390,26 @@
       "title": "Section 232 Pharmaceutical Tariffs",
       "cardTitle": "Pharma Tariff Model",
       "links": [
-        {"label": "Research Note", "url": "https://mrk-section232-research.vercel.app/MRK_Section232_Research_Note.pdf"},
-        {"label": "Valuation Model", "url": "https://mrk-section232-research.vercel.app/"}
+        {
+          "label": "Research Note",
+          "url": "https://mrk-section232-research.vercel.app/MRK_Section232_Research_Note.pdf"
+        },
+        {
+          "label": "Valuation Model",
+          "url": "https://mrk-section232-research.vercel.app/"
+        }
       ],
       "summary": "I modeled tariff exposure for 13 drugmakers and estimated how import duties could affect Merck’s cash flow.",
       "subtitle": "Research Note & Valuation Model",
       "category": "Research",
       "type": "Steel",
       "headlineMetric": "13 Drugmakers | $1.0B Peak Duty",
-      "tools": ["Excel", "DCF Valuation", "FDA Supply Data", "Policy Analysis"],
+      "tools": [
+        "Excel",
+        "DCF Valuation",
+        "FDA Supply Data",
+        "Policy Analysis"
+      ],
       "bullets": [
         "Examined Section 232 pharmaceutical tariff exposure across 13 drugmakers, combining FDA supply data and policy analysis to show Merck's modeled terminal rate was 15% rather than the 100% headline tariff.",
         "Modeled a 10 year US tariff path across 3 periods and 7 origin tiers in Excel, flowing transfer price customs value through COGS and FCFF to estimate $1.0B peak annual duty and 5.1% of pre tariff EBIT in FY2029."
@@ -338,15 +420,26 @@
       "title": "European Gas & LNG Under Geopolitical Shocks",
       "cardTitle": "European Gas & LNG",
       "links": [
-        {"label": "Market Analysis Paper", "url": "https://gas-lng-research.vercel.app/European_Gas_LNG_Research_Paper.pdf"},
-        {"label": "Data Models", "url": "https://gas-lng-research.vercel.app/European_Gas_LNG_Models.pdf"}
+        {
+          "label": "Market Analysis Paper",
+          "url": "https://gas-lng-research.vercel.app/European_Gas_LNG_Research_Paper.pdf"
+        },
+        {
+          "label": "Data Models",
+          "url": "https://gas-lng-research.vercel.app/European_Gas_LNG_Models.pdf"
+        }
       ],
       "summary": "I studied 28 years of gas prices to see when geopolitical shocks mattered most. Low storage amplified their impact.",
       "subtitle": "Market Analysis Paper & Data Models",
       "category": "Analytics",
       "type": "Ice",
       "headlineMetric": "28 Year Panel | 0.57 PR AUC",
-      "tools": ["Time Series VAR", "Classification", "Python", "Market Modeling"],
+      "tools": [
+        "Time Series VAR",
+        "Classification",
+        "Python",
+        "Market Modeling"
+      ],
       "bullets": [
         "Determined how geopolitical shocks affected European gas prices across 28 years of market and MIT economic data, finding little standalone effect but 65% higher prices under tight inventory reversing within 12 months.",
         "Trained a walk forward classifier on 17 features across 340 months with a purge gap, reaching 0.57 PR AUC vs. a 0.11 base rate and measuring a $22.67/MMBtu Europe Asia LNG premium in 2022 peaking at $48.83.",
@@ -361,12 +454,75 @@
       "subtitle": "Consumer Insights & Go To Market Strategy",
       "category": "Product",
       "type": "Normal",
-      "headlineMetric": "500+ Surveyed | 5+ Personas",
-      "tools": ["Survey Analytics", "Hypothesis Testing", "AIDA Funnel", "GTM Strategy"],
+      "headlineMetric": "500+ Responses | 5 Personas",
+      "tools": [
+        "Survey Analytics",
+        "Hypothesis Testing",
+        "AIDA Funnel",
+        "GTM Strategy"
+      ],
       "bullets": [
-        "Surveyed 500+ potential wireless speaker customers in Google Forms, ranking 4+ product features and identifying sound quality, battery life, and connectivity as leading requirements for a new speaker model.",
-        "Segmented 200+ survey responses by age, price, and purchase channel using descriptive statistics, correlation, and hypothesis tests, identifying ages 35 to 54 as the highest intent group for $100 to $200+ positioning.",
-        "Mapped 4 AIDA stages and 5+ customer personas from survey findings, translating feature, price, and channel preferences into product positioning and GTM recommendations presented to the project team."
+        "Analyzed 500+ survey responses to prioritize sound quality, battery life and connectivity across price tiers.",
+        "Used hypothesis tests and five personas mapped in Miro to recommend a four-stage AIDA campaign for buyers aged 35–54."
+      ]
+    },
+    {
+      "tmNumber": "TM08",
+      "title": "ProductQuest",
+      "cardTitle": "ProductQuest",
+      "subtitle": "Interactive product management game",
+      "category": "Product",
+      "type": "Normal",
+      "headlineMetric": "12 Turns | 150+ Users",
+      "tools": [
+        "Next.js",
+        "RICE",
+        "Figma",
+        "PostHog"
+      ],
+      "summary": "I built a game where players have 12 turns to take a product through six stages, from discovery to launch and beyond.",
+      "bullets": [
+        "Turned user needs into stories and acceptance criteria, prioritized features with RICE and prototyped flows in Figma.",
+        "Launched to 150+ users. I compared activation, retention and completion across A/B variants and used player feedback to prioritize onboarding fixes."
+      ]
+    },
+    {
+      "tmNumber": "TM09",
+      "title": "LogisticsLegend",
+      "cardTitle": "LogisticsLegend",
+      "subtitle": "Supply chain strategy game",
+      "category": "Supply Chain",
+      "type": "Steel",
+      "headlineMetric": "12 Months | 6 Stages",
+      "tools": [
+        "Python",
+        "SQL",
+        "Google OR-Tools"
+      ],
+      "summary": "I built a game where players manage a year of electronics supply decisions and see how disruptions affect inventory, orders and cash.",
+      "bullets": [
+        "Connected Holt-Winters demand forecasts to materials planning, safety stock and freight routing.",
+        "Compared supplier allocations and production schedules using inventory cost, order fill rate and working capital."
+      ]
+    },
+    {
+      "tmNumber": "TM10",
+      "title": "FareHunter",
+      "cardTitle": "FareHunter",
+      "subtitle": "HackTX 2025 semifinalist",
+      "category": "Product",
+      "type": "Ground",
+      "headlineMetric": "Up to 40% · Simulated",
+      "tools": [
+        "React",
+        "Node.js",
+        "Mapbox",
+        "Uber Sandbox"
+      ],
+      "summary": "I built a rideshare prototype in 24 hours that finds cheaper drop-off points within walking or transit distance.",
+      "bullets": [
+        "Compared routes and sandbox fare estimates to suggest where riders could finish their trip on foot or by transit.",
+        "Alternative drop-offs reduced simulated fares by up to 40%."
       ]
     }
   ],
@@ -375,14 +531,14 @@
       "badgeName": "Product Builder Badge",
       "org": "Product@TAMU",
       "logo": "/sprites/resume/product-tamu.webp",
-      "summary": "I led six engineers and designers to build AggieCourse AI, cutting the time students spent planning schedules by 60%.",
+      "summary": "I led eight engineers and designers on AggieCourse AI. Our 500+ beta users spent 60% less time planning schedules.",
       "role": "Technical Product Management Team Lead",
       "location": "College Station, Texas",
       "timeframe": "August 2025 to Present",
       "headlineMetric": "60% Faster Scheduling | 30+ Trained",
       "bullets": [
-        "Led 6 engineers and designers to deploy AggieCourse AI across 4 sprints, managing PRD and API specs to align frontend and backend delivery while reducing student scheduling time by 60% and preserving course preferences.",
-        "Taught 30+ members to use Jira, Figma, and Miro across 4 hands on workshops per semester while coordinating 5 company PM representatives for member meetings and Q&As."
+        "Turned student scheduling preferences into product requirements, Figma prototypes and Jira sprints.",
+        "Trained 30+ aspiring product managers in Figma, Jira, Miro and Productboard and hosted five product managers from tech companies."
       ]
     },
     {
@@ -395,17 +551,58 @@
       "timeframe": "August 2025 to Present",
       "headlineMetric": "35+ Employers | 150+ Students",
       "bullets": [
-        "Facilitated 4 professional development workshops per semester with 15+ corporate recruiters across tech, consulting, and logistics, leading resume reviews and mock interviews that helped 10+ members secure offers.",
+        "Partnered with 15+ recruiters on case workshops and mock interviews that helped 10+ members secure supply chain internships.",
         "Synthesized 200+ member survey responses in Excel to overhaul workshop topics and speaker selection, sustaining an 80%+ repeat attendance rate.",
         "Coordinated supply chain career fairs and networking nights with 35+ corporate employers, managing employer outreach, room logistics, and communications for 150+ attending students."
       ]
     }
   ],
   "skills": {
-    "analyticsAndTech": ["Python", "SQL", "R", "Power BI (DAX)", "Tableau", "Excel (VBA & Power Query)", "SQLite", "pandas", "NumPy", "XGBoost", "Linear Programming"],
-    "supplyChainAndProduct": ["SAP S/4HANA", "Jira", "Figma", "Miro", "Agile Delivery", "Risk Management", "Demand Planning", "A/B Testing"],
-    "aiAndCloud": ["Claude API", "LangChain", "E2B", "AWS", "Microsoft Copilot"]
+    "analyticsAndTech": [
+      "Python",
+      "SQL",
+      "R",
+      "Power BI (DAX)",
+      "Tableau",
+      "Excel (VBA & Power Query)",
+      "SQLite",
+      "pandas",
+      "NumPy",
+      "XGBoost",
+      "Linear Programming"
+    ],
+    "supplyChainAndProduct": [
+      "SAP S/4HANA",
+      "Jira",
+      "Figma",
+      "Miro",
+      "Agile Delivery",
+      "Risk Management",
+      "Demand Planning",
+      "A/B Testing"
+    ],
+    "aiAndCloud": [
+      "Claude API",
+      "LangChain",
+      "E2B",
+      "AWS",
+      "Microsoft Copilot"
+    ],
+    "certifications": [
+      "Aha! Product Management Professional Certificate",
+      "SAP S/4HANA Sourcing & Procurement Certificate"
+    ]
   },
-  "organizations": ["Perplexity AI Campus Partner", "Delta Sigma Pi", "180 Degrees Consulting"],
-  "interests": ["Pickup Basketball", "PC Building", "Pokémon Strategy", "Scuba Diving", "Streetwear"]
+  "organizations": [
+    "Perplexity AI Campus Partner",
+    "Delta Sigma Pi",
+    "180 Degrees Consulting"
+  ],
+  "interests": [
+    "Pickup Basketball",
+    "PC Building",
+    "Pokémon Strategy",
+    "Scuba Diving",
+    "Streetwear"
+  ]
 }

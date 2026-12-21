@@ -127,7 +127,7 @@ function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
      <div className="project-meta">
        <h2><PixelBall/> {String(page+1).padStart(3,"0")} {project.cardTitle}</h2>
        <Chips items={project.tools}/>
-       {["TM01","TM02"].includes(project.tmNumber) && <button className="project-view" onClick={()=>setDemo(true)}>Play demo</button>}
+       {["TM01","TM02","TM05"].includes(project.tmNumber) && <button className="project-view" onClick={()=>setDemo(true)}>Play demo</button>}
        {project.links ? <div className="project-links">
          {project.links.map(link => <a className="project-view" key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
        </div> : <button className="project-view" onClick={() => openDetails(details)}>View Project</button>}
@@ -178,7 +178,8 @@ export default function DexPages({tab,page,jump,shiny,toggle,openStats}:{openSta
   return <RecordPanel summary={r.summary} artwork={<Image src={r.logo} alt={label + " logo"} width={160} height={160} unoptimized className="resume-logo"/>}
     title={String(page+1).padStart(3,"0")+" "+label} subtitle={r.role.split(" (")[0]}
     facts={<dl>{[["FROM",from],["TO",to]].map(([k,v])=><div key={k}><dt>{k}:</dt><dd>{shortDate(v)}</dd></div>)}</dl>}>
-    {org.includes("NXP") && <FabFloor/>}<Bullets items={r.bullets}/>{upcoming&&<p>{r.role} · {upcoming}</p>}{"tools" in r&&<Chips items={r.tools}/>}
+    {org.includes("NXP") && <FabFloor/>}<Bullets items={r.bullets}/>{upcoming&&<p>{upcoming}</p>}{"tools" in r&&<Chips items={r.tools}/>}
+    {page === roles.length - 1 && <><h3>Certifications</h3><Bullets items={p.skills.certifications}/></>}
   </RecordPanel>;
  }
  if(page===1)return <TrainerLog/>;

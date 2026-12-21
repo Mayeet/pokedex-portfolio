@@ -27,10 +27,43 @@ const foods = [
   {name:"Egg", cost:35, protein:6}, {name:"½ cup lentils",cost:42,protein:9},
   {name:"Greek yogurt",cost:90,protein:17}, {name:"Chicken serving",cost:145,protein:26}
 ];
+export function dutyInMillions(taxableMillions: number, ratePercent: number) {
+  return taxableMillions * ratePercent / 100;
+}
+
+function TariffLab({back}: {back: () => void}) {
+  const [value, setValue] = useState(100);
+  const [rate, setRate] = useState(15);
+  const duty = dutyInMillions(value, rate);
+  const delta = duty - dutyInMillions(value, 15);
+  return (
+    <article className="field-activity">
+      <button className="project-view" onClick={back}>Back to project</button>
+      <h2>Section 232 · Duty lab</h2>
+      <p>Try a sample shipment. Compare its duty with the model’s 15% terminal rate.</p>
+      <label>Taxable imports · ${value}M
+        <input type="range" min="0" max="500" step="10" value={value}
+          onChange={event => setValue(Number(event.target.value))} />
+      </label>
+      <label>Tariff rate · {rate}%
+        <input type="range" min="0" max="100" value={rate}
+          onChange={event => setRate(Number(event.target.value))} />
+      </label>
+      <output aria-live="polite">
+        Duty · ${duty.toFixed(1)}M<br />
+        {delta === 0 ? "Same duty as baseline" :
+          `${Math.abs(delta).toFixed(1)}M ${delta > 0 ? "more" : "less"} than baseline`}
+      </output>
+      <button className="project-view" onClick={() => { setValue(100); setRate(15); }}>Reset</button>
+    </article>
+  );
+}
+
 export function ProjectDemo({code,back}:{code:string;back:()=>void}) {
   const [budget,setBudget]=useState(200);
   const [distance,setDistance]=useState(16);
   const [guarded,setGuarded]=useState(false);
+  if (code === "TM05") return <TariffLab back={back} />;
   const nutrition=code==="TM01";
   let best={protein:0,cost:0,names:[] as string[]};
   for(let mask=1;mask<16;mask++){
