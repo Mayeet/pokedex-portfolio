@@ -22,10 +22,10 @@
 .volbeat,.illumise {--size:clamp(28px,3.5vw,46px)}
 .volbeat {bottom:4%}.illumise {bottom:1%}
 /* Give passing visitors their own stretch of water, sky or grass. */
-.coastal-wildlife { transition:opacity .35s }
-.coast-visit:is([data-event=koi],[data-event=whale],[data-event=sail]) + .coastal-wildlife:has(.lapras,.magikarp),
-.coast-visit:is([data-event=gull],[data-event=wren]) + .coastal-wildlife:has(.drifloon),
-.coast-visit[data-event=fireflies] + .coastal-wildlife:has(.volbeat,.illumise) {
+.wild-route { transition:opacity .35s }
+.coast-visit:is([data-event=koi],[data-event=whale],[data-event=sail]) + .coastal-wildlife > :is(.lapras,.magikarp),
+.coast-visit:is([data-event=gull],[data-event=wren]) + .coastal-wildlife > :is(.drifloon),
+.coast-visit[data-event=fireflies] + .coastal-wildlife > :is(.volbeat,.illumise) {
   opacity:0;
   visibility:hidden;
   transition:opacity .35s, visibility 0s .35s;
