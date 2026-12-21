@@ -130,7 +130,7 @@ function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
        <h2>{project.title}</h2><p>{project.subtitle}</p>
        <Chips items={project.tools}/>
        <Bullets items={project.bullets}/>
-       <div className="jumps" aria-label="Select project">{p.projects.map((x,i)=><button key={x.tmNumber} aria-label={x.title} aria-pressed={i===page} onClick={()=>jump(i)}>{String(i+1).padStart(2,"0")}</button>)}</div>
+       <div className="jumps" aria-label="Select project">{p.projects.map((x,i)=><button key={x.tmNumber} aria-label={x.title} aria-pressed={i===page-1} onClick={()=>jump(i+1)}>{String(i+1).padStart(2,"0")}</button>)}</div>
    </SummaryDetails>
  </article>;
 }
@@ -147,7 +147,6 @@ function DemoLibrary() {
    </div>
    <p>Full projects</p>
    <div className="demo-library">
-     <a className="project-view" href="https://nutrient-optimizer-mdmdic918-mayeet-7442s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">Nutrient Optimizer</a>
      <a className="project-view" href="https://nba-shot-probability.vercel.app/" target="_blank" rel="noopener noreferrer">NBA Shot Probability</a>
      <a className="project-view" href="https://mrk-section232-research.vercel.app/" target="_blank" rel="noopener noreferrer">Section 232</a>
    </div>
@@ -182,7 +181,7 @@ export default function DexPages({tab,page,jump,shiny,toggle,openStats}:{openSta
   if(page===2)return <><div className="move-box">{moves.map((m,i)=><button key={m.slot} aria-pressed={i===move} onClick={()=>selectMove(i)}><b>{m.moveName}</b><TypeBadge type={m.type}/><small>{m.category} · {m.power}</small></button>)}</div><div className="dialog"><b>{moves[move].company}</b><p>{moves[move].moveStory}</p></div></>;
   return <><div className="statbox">{p.baseStats.map((s,i)=><button key={s.stat} aria-pressed={stat===i} onClick={()=>selectStat(i)}><b>{s.stat}</b><span>{s.label}</span><strong>{s.value}</strong><i><em style={{animationDelay:i*55+"ms",width:s.value+"%",background:s.value>=95?"#23CD5E":s.value>=85?"#a0e515":s.value>=70?"#ffdd57":"#ff7f0f"}}/></i></button>)}<b>Total · {p.baseStats.reduce((n,s)=>n+s.value,0)}</b></div><div className="dialog">{p.baseStats[stat].proof}</div></>;
  }
- if(tab==="projects")return page===p.projects.length ? <DemoLibrary/> : <ProjectCard key={page} page={page} jump={jump}/>;
+ if(tab==="projects")return page===0 ? <DemoLibrary/> : <ProjectCard key={page} page={page-1} jump={jump}/>;
  if(tab==="resume"){
   if(page===roles.length) return <article className="record-copy" tabIndex={0} aria-label="Education, skills and certifications">
    <h2>Education</h2><p>{e.education}<br/>{e.degree}<br/>{e.graduation}<br/>{e.majorGpa} · {e.gpa}<br/>Minor: {e.minor}</p>
