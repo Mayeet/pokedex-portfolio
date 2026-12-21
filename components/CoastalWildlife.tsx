@@ -4,11 +4,11 @@ import { useState, type CSSProperties } from "react";
 import "./coastal-wildlife.css";
 
 const residents = [
-  {id:131,name:"lapras",seconds:29,phase:-2},
-  {id:129,name:"magikarp",seconds:17,phase:-15},
-  {id:425,name:"drifloon",seconds:32,phase:-28},
-  {id:313,name:"volbeat",seconds:19,phase:-2},
-  {id:314,name:"illumise",seconds:23,phase:-21}
+  {id:131,name:"lapras",seconds:24,phase:-1},
+  {id:129,name:"magikarp",seconds:17,phase:-16},
+  {id:425,name:"drifloon",seconds:21,phase:-16},
+  {id:313,name:"volbeat",seconds:12,phase:-3},
+  {id:314,name:"illumise",seconds:14,phase:-11}
 ];
 export default function CoastalWildlife() {
   const [reaction,setReaction]=useState({id:0,n:0});

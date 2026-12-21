@@ -14,11 +14,11 @@
 @keyframes project-sweep { from { top:0 } 95% { opacity:.9 } to { top:100%;opacity:0 } }
 @keyframes entry-glow { from { text-shadow:0 0 6px #42d5d0 } }
 .sky-event { position:absolute; inset:0; overflow:hidden; pointer-events:none }
-.sky-event i { position:absolute; top:12%; left:6%; width:7px; height:4px; background:#85a949; opacity:0; animation:sky-leaf 43s linear infinite }
-.sky-event i:nth-child(2) { margin:16px; animation-delay:1s }
-.sky-event i:nth-child(3) { margin:30px; animation-delay:1.6s }
+.sky-event i { position:absolute; top:12%; left:6%; width:7px; height:4px; background:#85a949; opacity:0; animation:sky-leaf 21s linear -16s infinite }
+.sky-event i:nth-child(2) { margin:16px; animation-delay:-15s }
+.sky-event i:nth-child(3) { margin:30px; animation-delay:-14.4s }
 @keyframes sky-leaf { 0%,78% { opacity:0 } 79% { opacity:.85 } 86% { transform:translate(13vw,5vh) rotate(85deg) } 97% { opacity:.7 } 100% { opacity:0;transform:translate(34vw,15vh) rotate(210deg) } }
-[data-palette=night] .sky-event i { left:62%; top:4%; width:27px; height:2px; background:linear-gradient(to right,#fff,transparent); animation:sky-meteor 37s linear infinite }
+[data-palette=night] .sky-event i { left:62%; top:4%; width:27px; height:2px; background:linear-gradient(to right,#fff,transparent); animation:sky-meteor 17s linear -15s infinite }
 [data-palette=night] .sky-event i~i { display:none }
 @keyframes sky-meteor { 0%,95% { opacity:0;transform:rotate(-26deg) } 96% { opacity:1 } 100% { opacity:0;transform:translate(-22vw,10vw) rotate(-26deg) } }
 .device[data-on=false]>:not(.closed-cover),.device[data-on=false]:before { visibility:hidden }

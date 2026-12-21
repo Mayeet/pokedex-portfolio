@@ -8,24 +8,30 @@
 .lapras {bottom:15%;--size:clamp(48px,7vw,84px)}
 .lapras .wild-bob {clip-path:inset(0 0 15%)}
 .magikarp {bottom:12%;--size:clamp(30px,4vw,52px)}
-.wild-route.drifloon {left:68%;right:auto;--route-width:30vw;top:17%;--size:clamp(32px,5vw,63px)}
+.wild-route.drifloon {
+  left:2%;
+  top:1.5svh;
+  --route-width:calc(96vw - 154px);
+  --size:clamp(30px,6svh,62px);
+}
+.wild-route.drifloon .wild-bob { --swell:2svh }
 .volbeat,.illumise {--size:clamp(28px,3.5vw,46px)}
 .volbeat {bottom:4%}.illumise {bottom:1%}
-.landscape:not([data-palette=sunset]) .drifloon,.landscape:not([data-palette=night]) :is(.volbeat,.illumise) {display:none}
+[data-palette=day] .illumise, [data-palette=sunset] .volbeat { display:none }
 .wild-wake {position:absolute;bottom:13%;left:50%;width:60%;height:4px;border-radius:50%;border:2px solid #daf7ff}
 .drifloon .wild-wake {display:none}
 :is(.volbeat,.illumise) .wild-wake {bottom:31%;width:4px;height:4px;background:#fff8aa;border:0;box-shadow:0 0 7px 2px #f1ff97}
 
-/* Offset water and grass territories so nearby species never share a turnaround. */
-.wild-route.lapras {left:2%;--route-width:34vw}
-.wild-route.magikarp {left:55%;--route-width:27vw}
-.wild-route.volbeat {left:25%;--route-width:23vw}
-.wild-route.illumise {left:77%;--route-width:22vw}
+/* Swimmers pass behind the casing at different depths. */
+.wild-route.lapras { left:1%; --route-width:96vw }
+.wild-route.magikarp { left:3%; --route-width:89vw }
+.wild-route.volbeat { left:3%; --route-width:45vw }
+.wild-route.illumise { left:52%; --route-width:45vw }
 .sinnoh .device {z-index:1}
 .wild-route {pointer-events:auto;border:0;background:transparent;padding:0;cursor:pointer}
 .wild-route:focus-visible {outline:2px dashed white}
 .repel-switch {position:absolute;top:12px;right:54px;z-index:2;background:#334662;color:white;border:2px solid #70849a;padding:4px 8px;border-radius:5px;font:14px var(--pixel)}
-.landscape[data-repel=true] :is(.coastal-wildlife,.sky-event){display:none}
+.landscape[data-repel=true] .coastal-wildlife{display:none}
 .lapras .wild-facing:after {content:"";position:absolute;top:85%;left:0;width:100%;height:23%;background:var(--art) center/100% 300%;transform:scaleY(-1);opacity:.29;mask-image:repeating-linear-gradient(transparent 0 2px,black 2px 4px);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.lapras .wild-facing:after{background-image:var(--still)}}
 .habitat-tabs {display:flex;gap:5px;margin-bottom:6px}.habitat-tabs button {padding:3px 8px;border:1px solid #526d76}.habitat-tabs [aria-pressed=true]{background:#ffe097}
@@ -33,7 +39,6 @@
 .touch-actions:has(.party-select) button:first-of-type {top:24%}
 .touch-actions:has(.party-select) button:nth-of-type(2){top:48%}
 .shot-court svg.shot-map {height:clamp(90px,26cqw,148px);cursor:crosshair}
-.landscape[data-repel=true] * {animation-play-state:paused}
 
 /* Keep the flight above the casing and the swimmers clear of its lower edge. */
 @media (max-aspect-ratio: 1/1) {
@@ -43,9 +48,22 @@
     top:2svh;
     --size:clamp(28px,5vw,42px);
   }
-  .wild-route.drifloon .wild-bob { --swell:2svh }
-  .wild-route.lapras { left:1%; --route-width:26vw; bottom:12% }
-  .wild-route.magikarp { left:56%; --route-width:29vw; bottom:11% }
-  .wild-route.volbeat { left:6%; --route-width:24vw }
-  .wild-route.illumise { left:72%; --route-width:26vw; bottom:3% }
+
+  .wild-route.lapras { left:1%; --route-width:95vw; bottom:15% }
+  .wild-route.magikarp { left:3%; --route-width:81vw; bottom:11% }
+  .wild-route.volbeat { left:3%; --route-width:41vw }
+  .wild-route.illumise { left:57%; --route-width:40vw; bottom:3% }
+}
+
+@media (max-aspect-ratio: 1/1) and (prefers-reduced-motion:no-preference) {
+  .wild-route, .wild-facing { animation-delay:var(--compact-phase,var(--phase)) }
+  .wild-route { animation-duration:var(--compact-leg) }
+  .wild-facing { animation-duration:calc(var(--compact-leg) * 2) }
+  .wild-route.lapras { --compact-leg:15s }
+  .wild-route.magikarp { --compact-leg:11s; --compact-phase:-10s }
+  .wild-route.drifloon { --compact-leg:10s }
+  .wild-route.volbeat, .wild-route.illumise { --compact-leg:8s }
+}
+@media (max-height: 500px) {
+  .wild-route.drifloon { top:0; --size:8svh }
 }
