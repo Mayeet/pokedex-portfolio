@@ -1,9 +1,9 @@
 import profile from "@/data/pokedexProfile.json";
 
 const labels = {
-  analyticsAndTech: "Analytics & Technology",
-  supplyChainAndProduct: "Supply Chain & Product",
-  aiAndCloud: "AI & Cloud",
+  product: "Product",
+  supplyChain: "Supply Chain",
+  tools: "Tools",
 } as const;
 
 export default function ProfileGroups({ resume = false }: { resume?: boolean }) {
