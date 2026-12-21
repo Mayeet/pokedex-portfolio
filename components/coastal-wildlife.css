@@ -2,6 +2,9 @@
 .wild-route {position:absolute;left:0;width:var(--size);height:var(--size);image-rendering:pixelated}
 .wild-facing,.wild-bob,.wild-art {display:block;width:100%;height:100%}
 .wild-art {background:var(--art) center bottom / contain no-repeat}
+@media (prefers-reduced-motion:reduce) {
+  .wild-route .wild-art {background-image:var(--still)}
+}
 .lapras {bottom:15%;--size:clamp(48px,7vw,84px)}
 .lapras .wild-bob {clip-path:inset(0 0 15%)}
 .magikarp {bottom:12%;--size:clamp(30px,4vw,52px)}
@@ -31,3 +34,18 @@
 .touch-actions:has(.party-select) button:nth-of-type(2){top:48%}
 .shot-court svg.shot-map {height:clamp(90px,26cqw,148px);cursor:crosshair}
 .landscape[data-repel=true] * {animation-play-state:paused}
+
+/* Keep the flight above the casing and the swimmers clear of its lower edge. */
+@media (max-aspect-ratio: 1/1) {
+  .wild-route.drifloon {
+    left:4%;
+    --route-width:min(53vw, calc(96vw - 166px));
+    top:2svh;
+    --size:clamp(28px,5vw,42px);
+  }
+  .wild-route.drifloon .wild-bob { --swell:2svh }
+  .wild-route.lapras { left:1%; --route-width:26vw; bottom:12% }
+  .wild-route.magikarp { left:56%; --route-width:29vw; bottom:11% }
+  .wild-route.volbeat { left:6%; --route-width:24vw }
+  .wild-route.illumise { left:72%; --route-width:26vw; bottom:3% }
+}

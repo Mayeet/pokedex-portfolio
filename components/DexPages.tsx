@@ -125,7 +125,7 @@ function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
        <strong>{project.headlineMetric}</strong>
      </div>
      <div className="project-meta">
-       <h2><PixelBall/> {String(page+1).padStart(3,"0")} {project.cardTitle}</h2>
+       <h2><PixelBall/> {String(page+1).padStart(3,"0")} {project.cardTitle === "NutrientOptimizer" ? <>Nutrient<wbr/>Optimizer</> : project.cardTitle}</h2>
        <Chips items={project.tools}/>
        {["TM01","TM02","TM05"].includes(project.tmNumber) && <button className="project-view" onClick={()=>setDemo(true)}>Play demo</button>}
        {project.links ? <div className="project-links">
@@ -134,7 +134,9 @@ function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
      </div>
    </div>
    <SummaryDetails badge="project" details={details} summary={project.summary} label="Full project description">
-       <h2>{project.title}</h2><p>{project.subtitle}</p><Bullets items={project.bullets}/>
+       <h2>{project.title}</h2><p>{project.subtitle}</p>
+       <Chips items={project.tools}/>
+       <Bullets items={project.bullets}/>
        <div className="jumps" aria-label="Select project">{p.projects.map((x,i)=><button key={x.tmNumber} aria-label={x.title} aria-pressed={i===page} onClick={()=>jump(i)}>{String(i+1).padStart(2,"0")}</button>)}</div>
    </SummaryDetails>
  </article>;
