@@ -233,6 +233,14 @@
     width:30px;
   }
   [data-event=gull] .guest-motion, [data-event=wren] .guest-motion { animation-name:short-glide }
+  /* Keep the glowing visitor below the larger swimmer on narrow screens. */
+  [data-event=ray] .coast-guest { bottom:12%; width:clamp(23px,3.5svh,32px) }
+  [data-event=ray] .guest-motion { animation-name:shallow-pulse }
   .coast-sail { bottom:19%; width:20px }
 }
 @keyframes short-glide { to { transform:translateY(-6px) rotate(6deg) } }
+
+@keyframes shallow-pulse {
+  from { transform:translateY(0); filter:drop-shadow(0 0 2px #88efff) }
+  to { transform:translateY(-.45svh); filter:drop-shadow(0 0 4px #54e6ef) brightness(1.35) }
+}
