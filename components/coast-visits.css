@@ -28,7 +28,18 @@
 }
 .guest-motion, .coast-visit svg { display:block; width:100% }
 .guest-motion { position:relative }
-.coast-guest[data-shiny=true] svg {
+.guest-motion img {
+  display:block;
+  width:100%;
+  image-rendering:pixelated;
+  transform:scaleX(-1);
+}
+[data-event=hare] .guest-motion img {
+  width:auto;
+  height:clamp(26px,5svh,46px);
+  margin:auto;
+}
+.coast-guest[data-shiny=true] :is(svg,img) {
   filter:hue-rotate(115deg) saturate(1.5) drop-shadow(0 0 3px #ffdc79);
 }
 .guest-glitter {

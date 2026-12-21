@@ -5,6 +5,11 @@ import { discover } from "./TrainerLog";
 import type { Palette } from "./SinnohSky";
 import "./coast-visits.css";
 
+const sprites = {
+  gull: [278, "Wingull"], wren: [333, "Swablu"], koi: [456, "Finneon"],
+  hare: [427, "Buneary"], ray: [170, "Chinchou"], hedgehog: [492, "Shaymin"],
+} as const satisfies Record<Visitor, readonly [number, string]>;
+
 const seconds = {
   gull: 12, wren: 14, koi: 6, hare: 10, ray: 12, hedgehog: 9,
   whale: 16, sail: 19, meteor: 2, fireflies: 9, rain: 16,
@@ -25,7 +30,9 @@ function isVisitor(name: EventName): name is Visitor {
 
 function VisitorButton({ species, shiny }: { species: Visitor; shiny: boolean }) {
   const [greeting, setGreeting] = useState(0);
-  const label = (shiny ? "Shiny " : "") + visitorNames[species];
+  const [failed, setFailed] = useState(false);
+  const [id, name] = sprites[species];
+  const label = (shiny ? "Shiny " : "") + (failed ? visitorNames[species] : name);
 
   function greet() {
     setGreeting(count => count + 1);
@@ -38,7 +45,10 @@ function VisitorButton({ species, shiny }: { species: Visitor; shiny: boolean })
       aria-label={"Spot " + label} onClick={greet}>
       <span className="wild-label">{label}</span>
       <span className="guest-motion">
-        <CoastArt species={species}/>
+        {failed ? <CoastArt species={species}/> : (
+          // eslint-disable-next-line @next/next/no-img-element -- Serve the original animated GIF.
+          <img src={`/coast/${id}.gif`} alt="" onError={() => setFailed(true)}/>
+        )}
         {shiny && <span className="guest-glitter" aria-hidden="true">✦</span>}
         {greeting > 0 && <span key={greeting} className="wild-sparks" aria-hidden="true">✦</span>}
       </span>
