@@ -13,14 +13,6 @@
 .first-scan+.project-meta h2 { animation:entry-glow .85s ease-out }
 @keyframes project-sweep { from { top:0 } 95% { opacity:.9 } to { top:100%;opacity:0 } }
 @keyframes entry-glow { from { text-shadow:0 0 6px #42d5d0 } }
-.sky-event { position:absolute; inset:0; overflow:hidden; pointer-events:none }
-.sky-event i { position:absolute; top:12%; left:6%; width:7px; height:4px; background:#85a949; opacity:0; animation:sky-leaf 21s linear -16s infinite }
-.sky-event i:nth-child(2) { margin:16px; animation-delay:-15s }
-.sky-event i:nth-child(3) { margin:30px; animation-delay:-14.4s }
-@keyframes sky-leaf { 0%,78% { opacity:0 } 79% { opacity:.85 } 86% { transform:translate(13vw,5vh) rotate(85deg) } 97% { opacity:.7 } 100% { opacity:0;transform:translate(34vw,15vh) rotate(210deg) } }
-[data-palette=night] .sky-event i { left:62%; top:4%; width:27px; height:2px; background:linear-gradient(to right,#fff,transparent); animation:sky-meteor 17s linear -15s infinite }
-[data-palette=night] .sky-event i~i { display:none }
-@keyframes sky-meteor { 0%,95% { opacity:0;transform:rotate(-26deg) } 96% { opacity:1 } 100% { opacity:0;transform:translate(-22vw,10vw) rotate(-26deg) } }
 .device[data-on=false]>:not(.closed-cover),.device[data-on=false]:before { visibility:hidden }
 .closed-cover { position:absolute; top:51%; left:4%; width:92%; height:44%; display:grid; justify-content:center; align-content:center; justify-items:center; gap:.35em; cursor:pointer; border:4px solid #821325; border-radius:12% 8% 12% 9%; color:#ffeddd; background:linear-gradient(155deg,#ff5666,#d71e35 48%,#ad172b); box-shadow:inset 0 3px #ff9ca6,inset -5px -6px #a71727,0 6px #611525; font:700 clamp(14px,4cqw,30px) var(--pixel); transform-origin:center top; animation:fold-shut .42s ease-out both }
 .closed-cover i { width:1.6em; height:1.6em; border-radius:50%; background:linear-gradient(#ea3643 44%,#382731 44% 56%,#f7f0dd 56%); border:3px solid #382731 }

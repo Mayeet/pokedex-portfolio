@@ -1,27 +1,20 @@
 import { useEffect, useState } from "react";
 import { FishingSpot } from "./CoastActivities";
+import CoastVisits from "./CoastVisits";
 import CoastalWildlife from "./CoastalWildlife";
 
 const motionKey = "sinnoh.backgroundMotion";
 
 function useBackgroundMotion() {
-  const [enabled, setEnabled] = useState(false);
+  const [enabled, setEnabled] = useState(true);
 
   useEffect(() => {
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => {
-      let saved = null;
+    const initial = window.requestAnimationFrame(() => {
       try {
-        saved = localStorage.getItem(motionKey);
-      } catch { /* Storage can be disabled in private browsing. */ }
-      setEnabled(saved === null ? !preference.matches : saved === "on");
-    };
-    const initial = window.setTimeout(sync, 0);
-    preference.addEventListener("change", sync);
-    return () => {
-      window.clearTimeout(initial);
-      preference.removeEventListener("change", sync);
-    };
+        setEnabled(localStorage.getItem(motionKey) !== "off");
+      } catch { /* Motion defaults to on when storage is unavailable. */ }
+    });
+    return () => window.cancelAnimationFrame(initial);
   }, []);
 
   function toggle() {
@@ -58,8 +51,9 @@ export default function SinnohSky({children}:{children:React.ReactNode}) {
     <div className="landscape" data-palette={palette} data-repel={repel} data-motion={motion.enabled ? "on" : "off"}>
       <div className="night-stars"/><i className="crescent"/>
       <div className="cloud-layer distant"/><div className="cloud-layer near"/>
-      <div key={palette} className="sky-event"><i/><i/><i/></div>
-      <div className="ocean-coast"/><div className="wave-glints"/><div className="grass-tufts"/><div className="sea-giant" aria-hidden="true"><i/><b/></div><div className="wind-band" aria-hidden="true"><i/><i/><i/></div><CoastalWildlife/>{!repel && <FishingSpot/>}
+      <div className="ocean-coast"/><div className="wave-glints"/><div className="grass-tufts"/>
+      {motion.enabled && <CoastVisits key={palette} palette={palette} repel={repel}/>}
+      <CoastalWildlife/>{!repel && <FishingSpot/>}
     </div>
     <div className="sky-tools" role="group" aria-label="Sky controls">
     {children}

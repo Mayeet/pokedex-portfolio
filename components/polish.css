@@ -20,18 +20,8 @@
 .fishing:is([data-phase=cast],[data-phase=bite]) i{width:8px;height:12px;border:1px solid #344754;background:linear-gradient(#df4d50 50%,#fff 50%);box-shadow:none}
 .fishing[data-phase=bite] i{animation:bite .36s infinite alternate}
 @keyframes ripple-cast{to{transform:scaleX(.72);opacity:.65}}@keyframes bite{to{transform:translateY(5px)}}
-.sea-giant{position:absolute;bottom:14%;width:100%;height:5%;overflow:hidden;pointer-events:none}
-.sea-giant i{position:absolute;bottom:0;width:clamp(78px,12vw,170px);height:100%;background:url('/coast/321.png') center/100% auto no-repeat;filter:brightness(0);animation:whale-pass 54s linear -34s infinite}
-.sea-giant b{position:absolute;bottom:35%;right:7%;width:4px;height:12px;background:#bcebf4;box-shadow:-4px -4px #c5f3ff,4px -4px #c5f3ff,-8px -2px #c5f3ff,8px -2px #c5f3ff;animation:spout 54s linear -34s infinite}
-@keyframes whale-pass{0%,65%{opacity:0;left:-15%}67%{opacity:.23}90%{opacity:.23}94%,100%{left:91%;opacity:0}}
-@keyframes spout{0%,93%,98%,100%{opacity:0}95%{opacity:.8;transform:translateY(-5px)}}
-.wind-band{position:absolute;bottom:3%;width:100%;height:4%;pointer-events:none;animation:passing-wind 18s linear -8s infinite}
-.wind-band i{position:absolute;bottom:0;width:18px;height:9px;background:#79ab55;clip-path:polygon(0 100%,30% 20%,25% 85%,65% 0,52% 78%,98% 20%,76% 100%)}.wind-band i:nth-child(2){left:26px;bottom:4px}.wind-band i:nth-child(3){left:62px}
-@keyframes passing-wind{0%,46%{opacity:0;transform:translateX(-80px)}48%,75%{opacity:.8}80%,100%{opacity:0;transform:translateX(100vw)}}
-.landscape[data-palette=sunset] .sky-event i{background:#fcbb59;animation-duration:21s}
 .landscape[data-palette=sunset] .drifloon .wild-art:not(.greeted){animation:gust-tug 24s ease-in-out infinite}
 @keyframes gust-tug{0%,67%,85%,100%{transform:none}74%{transform:translate(8px,-4px) rotate(6deg)}}
-.landscape[data-repel=true] .sea-giant{display:none}
 .contact-portrait{position:relative}.contact-portrait .trainer-follower{position:absolute;bottom:0;right:0;width:38%;height:auto;image-rendering:pixelated;animation:companion-hop 2.8s ease-in-out infinite}
 @keyframes companion-hop{0%,80%,100%{transform:none}90%{transform:translateY(-3px)}}
 .trainer-ball{position:absolute;left:68%;top:25%;width:12%;aspect-ratio:1;border-radius:50%;border:1px solid #4e2e29;background:linear-gradient(80deg,transparent 42%,#57352d 43% 50%,transparent 52%),linear-gradient(15deg,#de782d 45%,#663a2a 46% 51%,#ed9541 52%);animation:jersey-dribble 5s infinite}
