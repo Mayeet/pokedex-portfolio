@@ -301,6 +301,36 @@
   ],
   "projects": [
     {
+      "tmNumber": "TM07",
+      "title": "European Gas & LNG Under Geopolitical Shocks",
+      "cardTitle": "European Gas & LNG",
+      "subtitle": "Market Analysis & Data Models",
+      "category": "Analytics",
+      "type": "Ice",
+      "headlineMetric": "0.45 PR-AUC | 0.28 Baseline",
+      "tools": [
+        "Python",
+        "Time Series VAR",
+        "Classification",
+        "Event Study"
+      ],
+      "summary": "I studied how geopolitical shocks and storage conditions affect European gas and LNG markets.",
+      "bullets": [
+        "Analyzed European natural gas prices and storage responses to geopolitical shocks using monthly commodity prices and daily EU storage data.",
+        "Built a walk-forward classifier for price exuberance, achieving 0.45 PR-AUC against a 0.28 base rate."
+      ],
+      "links": [
+        {
+          "label": "View models",
+          "url": "https://gas-lng-research.vercel.app/"
+        },
+        {
+          "label": "View research repository",
+          "url": "https://github.com/Mayeet/european-gas-lng-research"
+        }
+      ]
+    },
+    {
       "tmNumber": "TM01",
       "title": "ProductQuest",
       "cardTitle": "ProductQuest",
