@@ -317,7 +317,8 @@
       "summary": "I studied how geopolitical shocks and storage conditions affect European gas and LNG markets.",
       "bullets": [
         "Analyzed European natural gas prices and storage responses to geopolitical shocks using monthly commodity prices and daily EU storage data.",
-        "Built a walk-forward classifier for price exuberance, achieving 0.45 PR-AUC against a 0.28 base rate."
+        "Built a walk-forward classifier for price exuberance, achieving 0.45 PR-AUC against a 0.28 base rate.",
+        "Determined how geopolitical shocks affected European gas prices across 28 years of market and MIT economic data, finding little standalone effect but 65% higher prices under tight inventory, reversing within 12 months."
       ],
       "links": [
         {
@@ -367,7 +368,8 @@
       "summary": "Consumer product strategy for a Beats wireless speaker.",
       "bullets": [
         "Defined product requirements for a Beats wireless speaker by analyzing 500+ Google Forms responses to prioritize sound quality, battery life, and connectivity and assess purchase intent across price tiers.",
-        "Recommended a 4-stage AIDA GTM strategy for buyers aged 35–54 by running hypothesis tests on 200+ responses within this segment and mapping 5 personas in Miro to guide pricing, positioning, and channel selection."
+        "Recommended a 4-stage AIDA GTM strategy for buyers aged 35–54 by running hypothesis tests on 200+ responses within this segment and mapping 5 personas in Miro to guide pricing, positioning, and channel selection.",
+        "Segmented 200+ survey responses by age, price, and purchase channel using descriptive statistics, correlation, and hypothesis tests, identifying ages 35-54 as the highest-intent group for $100-$200+ positioning."
       ]
     },
     {
@@ -420,7 +422,8 @@
       "summary": "Warehouse and delivery route recommendations for a food bank.",
       "bullets": [
         "Redesigned warehouse workflows for a food bank handling 7M lbs of food, projecting a 30% drop in picking distance with ABC slotting and one-way aisles while reducing volunteer onboarding from 25 to 5 minutes with visual SOPs.",
-        "Estimated an 18% reduction in transit mileage and 15% lower fleet fuel costs across 40 partner pantries by analyzing dispatch logs in Excel and clustering last-mile delivery routes across 6 counties."
+        "Estimated an 18% reduction in transit mileage and 15% lower fleet fuel costs across 40 partner pantries by analyzing dispatch logs in Excel and clustering last-mile delivery routes across 6 counties.",
+        "Diagnosed warehouse bottlenecks across a 7-million-pound regional food network, using process analysis to recommend ABC slotting and one-way lanes projected to cut walking 30% and boost throughput 22%."
       ]
     },
     {

@@ -255,3 +255,10 @@
   .sinnoh { --scene:min(87svh,148vw) }
   .sinnoh .device { top:-5svh }
 }
+
+/* Keep project links and navigation separated inside the scrollable details. */
+.project-detail-links { display:flex; flex-direction:column; align-items:stretch; gap:8px; margin:12px 0; }
+.project-detail-links .project-view { display:block; width:100%; box-sizing:border-box; white-space:normal; overflow-wrap:anywhere; line-height:1.2; text-align:center; padding:8px; }
+.project-notes .jumps { margin-top:14px; padding-top:10px; border-top:1px solid #d5dce5; gap:5px; }
+.project-notes .jumps button { flex:0 0 auto; min-width:32px; }
+.project-notes { overflow-wrap:anywhere; }

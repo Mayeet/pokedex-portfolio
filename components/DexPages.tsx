@@ -130,7 +130,7 @@ function ProjectCard({page,jump}:{page:number;jump:(index:number)=>void}){
        <h2>{project.title}</h2><p>{project.subtitle}</p>
        <Chips items={project.tools}/>
        <Bullets items={project.bullets}/>
-       {"links" in project && project.links?.map(link => <a className="project-view" key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
+       {"links" in project && project.links && <div className="project-detail-links">{project.links.map(link => <a className="project-view" key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}</div>}
        <div className="jumps" aria-label="Select project">{p.projects.map((x,i)=><button key={x.tmNumber} aria-label={x.title} aria-pressed={i===page} onClick={()=>jump(i+1)}>{String(i+1).padStart(2,"0")}</button>)}</div>
    </SummaryDetails>
  </article>;
