@@ -228,7 +228,7 @@
       "moveStory": "Flagged regulatory risks within 90 seconds of publication across 180+ sources, with source citations.",
       "company": "Avanon",
       "logo": "/sprites/resume/avanon.webp",
-      "summary": "Delivered regulatory alerts within 90 seconds and automated lead qualification.",
+      "summary": "Developed a crypto regulatory platform and secured discovery calls with 25% of target firms.",
       "role": "AI Product & Growth Associate",
       "location": "Austin, Texas (Remote)",
       "timeframe": "January 2026 to April 2026",
@@ -243,10 +243,10 @@
         "Avanon Agentix"
       ],
       "bullets": [
-        "Delivered regulatory alerts within 90 seconds of publication by defining requirements for a ChromaDB feature that ranked updates from 180+ sources on SEC and MAS regulations and MiCA by relevance to client products.",
-        "Converted 25% of 100+ target firms into discovery calls by analyzing funnel drop-offs in Mixpanel and automating lead prioritization in Python on Avanon Agentix using behavioral and firmographic signals.",
-        "Supported 15+ enterprise deals worth $50K+ and a 25% outreach-to-discovery conversion rate by automating lead qualification, intake routing, and SLA tracking in Python on Avanon Agentix.",
-        "Flagged regulatory risks within 90 seconds of publication across 180+ sources covering the SEC, MiCA, and MAS by building an AI workflow that ranked relevant updates and logged source citations."
+        "Developed a crypto regulatory platform delivering alerts within 90 seconds of publication by defining requirements for a ChromaDB semantic search feature ranking SEC, MAS, and MiCA updates from 180+ sources by client relevance.",
+        "Secured discovery calls with 25% of 100+ target firms by analyzing funnel drop-offs in Mixpanel and automating lead prioritization in Python on Avanon Agentix using behavioral and firmographic signals.",
+        "Secured discovery calls with 25% of target firms and supported 15+ enterprise deals totaling $50K+ by automating lead qualification, routing, and SLA tracking in Python on Avanon Agentix.",
+        "Built a crypto regulatory platform that flagged compliance risks within 90 seconds of publication across 180+ SEC, MiCA, and MAS sources by ranking relevant updates with an AI workflow and logging source citations."
       ]
     },
     {
@@ -256,7 +256,7 @@
       "company": "Flexera Global Inc.",
       "logo": "/sprites/resume/flexera-global.webp",
       "summary": "Analyzed chatbot sessions and improved the nightly ETL pipeline.",
-      "role": "Data Analyst Intern",
+      "role": "Product Analytics Intern",
       "location": "Houston, Texas",
       "timeframe": "June 2025 to August 2025",
       "type": "Electric",
@@ -270,8 +270,8 @@
         "DataMorphix PRIME"
       ],
       "bullets": [
-        "Guided chatbot redesigns that increased self-service resolution from 38% to 50% by analyzing 15,000+ sessions in SQL and Power BI and using DAX to identify conversation drop-offs.",
-        "Shortened a 2+ hour nightly ETL pipeline runtime by 25% in DataMorphix PRIME by optimizing SQL queries, implementing incremental loads, and adding composite indexes to accelerate dashboard refreshes."
+        "Guided chatbot redesigns that increased self-service resolution from 38% to 50% by analyzing 15,000+ sessions in SQL and Power BI (DAX) to identify conversation drop-offs and prioritize user experience improvements.",
+        "Accelerated daily product KPI reporting for stakeholders by reducing a 2+ hour nightly ETL pipeline’s runtime by 25% in DataMorphix PRIME through SQL query optimization, incremental loads, and composite indexing."
       ]
     },
     {
@@ -294,8 +294,8 @@
         "Excel Power Query"
       ],
       "bullets": [
-        "Revealed unallocated freight costs in a $3M+ global purchasing audit and traced 40% of procurement spend to one business segment using Excel VBA and Tableau.",
-        "Evaluated sourcing costs across 5 global fabrication hubs by building 3 cost models in Excel Power Query to compare steel prices, equipment costs, and applicable tariffs by location."
+        "Flagged unallocated freight costs and traced 40% of procurement spend to one business segment by auditing $3M+ in global purchases with Excel VBA and charting costs in Tableau.",
+        "Compared sourcing costs across 5 global fabrication hubs by building 3 cost models in Excel Power Query to quantify how steel prices, equipment costs, and tariffs affected total costs at each location."
       ]
     }
   ],
@@ -348,8 +348,8 @@
       "summary": "A 12-turn product management game spanning 6 lifecycle stages.",
       "bullets": [
         "Built a 12-turn product management game spanning 6 lifecycle stages by translating user needs into PRDs, user stories, and acceptance criteria, prioritizing the feature backlog through RICE, and prototyping end-to-end user flows in Figma.",
-        "Launched ProductQuest to 150+ users and prioritized onboarding improvements by combining qualitative user feedback with PostHog funnel analysis and comparing activation, retention, and game completion rates through A/B testing.",
-        "Simplified onboarding by designing an interactive tutorial covering prioritization, budgeting, and KPI analysis."
+        "Released ProductQuest to 150+ users and prioritized onboarding improvements by combining qualitative user feedback with PostHog funnel analysis and comparing player activation and game completion rates across A/B test variants.",
+        "Taught players to prioritize features, set budgets, and interpret KPIs in an interactive tutorial before their first turn."
       ]
     },
     {
@@ -419,8 +419,8 @@
       "tools": [],
       "summary": "Warehouse and delivery route recommendations for a food bank.",
       "bullets": [
-        "Redesigned warehouse workflows for a food bank handling 7M lbs of food, projecting 30% shorter picking routes through ABC slotting and one-way aisles while cutting volunteer onboarding from 25 to 5 minutes with visual SOPs.",
-        "Forecasted an 18% reduction in transit mileage and 15% lower fleet fuel costs across 40 partner pantries by analyzing dispatch logs in Excel and clustering last-mile delivery routes across 6 counties."
+        "Redesigned warehouse workflows for a food bank handling 7M lbs of food, projecting a 30% drop in picking distance with ABC slotting and one-way aisles while reducing volunteer onboarding from 25 to 5 minutes with visual SOPs.",
+        "Estimated an 18% reduction in transit mileage and 15% lower fleet fuel costs across 40 partner pantries by analyzing dispatch logs in Excel and clustering last-mile delivery routes across 6 counties."
       ]
     },
     {
@@ -454,9 +454,9 @@
       "timeframe": "August 2025 to Present",
       "headlineMetric": "60% Faster Scheduling | 30+ Trained",
       "bullets": [
-        "Reduced course scheduling time by 60% for 500+ beta users by leading 8 engineers and designers to launch AggieCourse AI’s preference-based scheduling through Confluence PRDs, Figma prototypes, and Jira sprints.",
+        "Launched AggieCourse AI’s preference-based course scheduler by leading 8 engineers and designers from Confluence PRDs and Figma prototypes through Jira sprints, cutting course scheduling time by 60% for 500+ beta users.",
         "Trained 30+ aspiring product managers in Figma, Jira, Miro, and Productboard by leading product teardown and roadmapping workshops and hosting 5 product managers from tech companies.",
-        "Clarified engineering handoffs by documenting scheduling edge cases and conflict resolution logic for AggieCourse AI."
+        "Clarified engineering requirements by defining acceptance criteria for resolving course conflicts in AggieCourse AI."
       ]
     },
     {
@@ -469,8 +469,8 @@
       "timeframe": "August 2025 to Present",
       "headlineMetric": "35+ Employers | 150+ Students",
       "bullets": [
-        "Helped 13 members secure supply chain internships by partnering with 22 technology, manufacturing, and logistics recruiters to deliver case preparation workshops and mock interviews.",
-        "Sustained an 83% repeat attendance rate across semester programs by analyzing 200+ member survey responses in Excel to refine workshop topics, event scheduling, and speaker selection.",
+        "Helped 13 members secure supply chain internships by partnering with 22 recruiters across technology, manufacturing, and logistics to run case preparation workshops and mock interviews each semester.",
+        "Sustained an 83% repeat attendance rate across semester programs by analyzing 200+ member survey responses in Excel to rank workshop topics by demand and refine event schedules and speaker selection.",
         "Coordinated career fairs for 150+ students and 35+ corporate partners by managing vendors, logistics, and budgets."
       ]
     }
