@@ -351,6 +351,12 @@
         "Built a 12-turn product management game spanning 6 lifecycle stages by translating user needs into PRDs, user stories, and acceptance criteria, prioritizing the feature backlog through RICE, and prototyping end-to-end user flows in Figma.",
         "Released ProductQuest to 150+ users and prioritized onboarding improvements by combining qualitative user feedback with PostHog funnel analysis and comparing player activation and game completion rates across A/B test variants.",
         "Taught players to prioritize features, set budgets, and interpret KPIs in an interactive tutorial before their first turn."
+      ],
+      "links": [
+        {
+          "label": "Play live demo",
+          "url": "https://productquest.vercel.app"
+        }
       ]
     },
     {
