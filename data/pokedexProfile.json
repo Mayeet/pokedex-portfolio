@@ -410,7 +410,7 @@
         "AI Automation",
         "Geospatial Analytics"
       ],
-      "summary": "Interactive supply chain intelligence across global sourcing hubs.",
+      "summary": "Interactive supply chain intelligence across global sourcing hubs.", "links": [{ "label": "Play live demo", "url": "https://supplyradar-omega.vercel.app" }],
       "bullets": [
         "Developed an interactive supply chain intelligence platform covering 50+ global sourcing hubs and 4 industries by automating daily news analysis with AI to map trade restrictions, material shortages, and logistics disruptions.",
         "Enabled 150+ Texas A&M students and faculty to assess regional sourcing risks by providing country and industry filters and 100% source traceability across disruption alerts and country briefings."
