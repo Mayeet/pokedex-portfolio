@@ -100,31 +100,31 @@
     {
       "stat": "HP",
       "label": "Supply Chain",
-      "value": 96,
+      "value": 100,
       "proof": "At Flex, I wanted to know which suppliers a tariff change would hit hardest. Mapping the exposure across more than 2,300 suppliers put a dollar figure on the risk: $44 million."
     },
     {
       "stat": "ATK",
       "label": "Product Management",
-      "value": 92,
+      "value": 100,
       "proof": "At Product@TAMU, I led 8 engineers and designers to launch AggieCourse AI’s preference-based scheduling, reducing course scheduling time by 60% for 500+ beta users."
     },
     {
       "stat": "DEF",
       "label": "AI & Automation",
-      "value": 94,
+      "value": 93,
       "proof": "Weekly reports used to mean another round of spreadsheet prep. At NXP, I built an agent to handle part of that work and cut prep time by 36%."
     },
     {
       "stat": "SPA",
       "label": "Python",
-      "value": 93,
+      "value": 90,
       "proof": "At Avanon, I automated lead qualification, intake routing, and SLA tracking in Python on Avanon Agentix."
     },
     {
       "stat": "SPD",
       "label": "SQL",
-      "value": 95,
+      "value": 92,
       "proof": "At Flexera, our nightly data refresh took more than two hours. I traced the slowdown in SQL and changed the job to load only new or updated records. It ran 25% faster."
     },
     {
