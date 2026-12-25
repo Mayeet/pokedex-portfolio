@@ -4,7 +4,7 @@
       "id": "13270",
       "name": "Mahith",
       "started": "2006-07-27",
-      "specialty": "Supply Chain & Analytics",
+      "specialty": "Product Management & Supply Chain",
       "school": "Texas A&M University",
       "major": "Supply Chain Management & MIS",
       "status": "Business Honors",
@@ -16,7 +16,7 @@
     "species": "Analyst Pokémon",
     "ht": "6'0\"",
     "wt": "??? lbs.",
-    "category": "The Supply Chain & Analytics Strategist",
+    "category": "The Product & Supply Chain Strategist",
     "types": [
       "Supply Chain",
       "MIS"
@@ -184,10 +184,9 @@
       "bullets": [
         "Shaped 3 product roadmap features in Productboard and Jira by analyzing 50,000+ customer accounts in SQL and Power BI to identify design-win drop-offs and gaps in the semiconductor portfolio.",
         "Cut weekly product performance reporting time by 36% across 250+ semiconductor SKUs by developing a LangChain and E2B AI workflow that automated Excel and Power BI reports for product managers.",
-        "Aligned quarterly launch plans across 80+ Smart Home SKUs and 15+ enterprise accounts by deploying a shared Power BI and Confluence readiness hub with engineering, data, and supply chain leads.",
-        "Aligned quarterly supply allocations across 80+ Smart Home SKUs and 15+ enterprise accounts by deploying a shared SAP S/4HANA and Power BI tracker for S&OP capacity and inventory planning.",
-        "Pinpointed 3 semiconductor supply bottlenecks by comparing demand forecasts and order backlogs across 50,000+ customer accounts with supplier lead times in SQL and Power BI.",
-        "Cut weekly POS reporting time by 36% across 250+ semiconductor SKUs by building a LangChain AI agent that automated distributor demand and inventory reporting in Excel and Power BI."
+        "Aligned quarterly launch plans and supply allocations across 80+ Smart Home SKUs and 15+ enterprise accounts by deploying a shared Power BI, Confluence, and SAP S/4HANA readiness hub with engineering, data, and supply chain leads for S&OP capacity and inventory planning.",
+        
+        "Pinpointed 3 semiconductor supply bottlenecks by comparing demand forecasts and order backlogs across 50,000+ customer accounts with supplier lead times in SQL and Power BI."
       ]
     },
     {
@@ -214,11 +213,8 @@
       ],
       "bullets": [
         "Surfaced $44M in tariff exposure across 2,300+ suppliers by launching a simulator for buyers that paired Claude API analysis of market and geopolitical events with Flex’s internal supply chain and financial data.",
-        "Identified $2.2M in potential cost savings across 180 hardware parts by partnering with finance and engineering to benchmark supplier pricing against target product costs in SQL and Excel.",
-        "Projected a 10% reduction in delivery delays by modeling order reallocations in Excel, validating bottlenecks with operations, and translating findings into Tableau dashboard requirements.",
-        "Uncovered $44M in tariff exposure across 2,300+ suppliers by building a simulator that combined Flex’s internal supply chain and financial data with market and geopolitical updates analyzed through the Claude API.",
-        "Identified $2.2M in potential procurement savings across 180 sourced parts by benchmarking supplier quotes and purchase orders against costed BOMs in SAP S/4HANA to support price negotiations.",
-        "Modeled a 10% reduction in delivery delays by auditing safety stock and MRP lead time parameters in SAP S/4HANA and simulating regional supplier reallocations in Excel and Tableau."
+        "Identified $2.2M in potential cost savings across 180 hardware parts by partnering with finance and engineering to benchmark supplier quotes and purchase orders against costed BOMs and target product costs in SAP S/4HANA, SQL, and Excel to support price negotiations.",
+        "Projected a 10% reduction in delivery delays by auditing safety stock and MRP lead time parameters in SAP S/4HANA, modeling regional supplier and order reallocations in Excel, validating bottlenecks with operations, and translating findings into Tableau dashboard requirements."
       ]
     },
     {
@@ -228,7 +224,7 @@
       "moveStory": "Flagged regulatory risks within 90 seconds of publication across 180+ sources, with source citations.",
       "company": "Avanon",
       "logo": "/sprites/resume/avanon.webp",
-      "summary": "Developed a crypto regulatory platform and secured discovery calls with 25% of target firms.",
+      "summary": "Developed a crypto regulatory platform and an AI receptionist for 12 HVAC businesses; secured discovery calls with 25% of target firms.",
       "role": "AI Product & Growth Associate",
       "location": "Austin, Texas (Remote)",
       "timeframe": "January 2026 to April 2026",
@@ -243,10 +239,9 @@
         "Avanon Agentix"
       ],
       "bullets": [
-        "Developed a crypto regulatory platform delivering alerts within 90 seconds of publication by defining requirements for a ChromaDB semantic search feature ranking SEC, MAS, and MiCA updates from 180+ sources by client relevance.",
-        "Secured discovery calls with 25% of 100+ target firms by analyzing funnel drop-offs in Mixpanel and automating lead prioritization in Python on Avanon Agentix using behavioral and firmographic signals.",
-        "Secured discovery calls with 25% of target firms and supported 15+ enterprise deals totaling $50K+ by automating lead qualification, routing, and SLA tracking in Python on Avanon Agentix.",
-        "Built a crypto regulatory platform that flagged compliance risks within 90 seconds of publication across 180+ SEC, MiCA, and MAS sources by ranking relevant updates with an AI workflow and logging source citations."
+        "Developed a crypto regulatory platform delivering alerts with source citations within 90 seconds of publication by defining requirements for a ChromaDB semantic search feature ranking SEC, MAS, and MiCA updates from 180+ sources by client relevance.",
+        "Secured discovery calls with 25% of 100+ target firms and supported 15+ enterprise deals totaling $50K+ by analyzing funnel drop-offs in Mixpanel and automating lead qualification, prioritization, routing, and SLA tracking in Python on Avanon Agentix using behavioral and firmographic signals.",
+        "Built an AI receptionist product for 12 HVAC businesses."
       ]
     },
     {
@@ -374,8 +369,7 @@
       "summary": "Consumer product strategy for a Beats wireless speaker.",
       "bullets": [
         "Defined product requirements for a Beats wireless speaker by analyzing 500+ Google Forms responses to prioritize sound quality, battery life, and connectivity and assess purchase intent across price tiers.",
-        "Recommended a 4-stage AIDA GTM strategy for buyers aged 35–54 by running hypothesis tests on 200+ responses within this segment and mapping 5 personas in Miro to guide pricing, positioning, and channel selection.",
-        "Segmented 200+ survey responses by age, price, and purchase channel using descriptive statistics, correlation, and hypothesis tests, identifying ages 35-54 as the highest-intent group for $100-$200+ positioning."
+        "Recommended a 4-stage AIDA GTM strategy for buyers aged 35–54 by running hypothesis tests on 200+ responses within this segment and mapping 5 personas in Miro to guide $100-$200+ pricing, positioning, and channel selection."
       ]
     },
     {
@@ -427,9 +421,8 @@
       "tools": [],
       "summary": "Warehouse and delivery route recommendations for a food bank.",
       "bullets": [
-        "Redesigned warehouse workflows for a food bank handling 7M lbs of food, projecting a 30% drop in picking distance with ABC slotting and one-way aisles while reducing volunteer onboarding from 25 to 5 minutes with visual SOPs.",
-        "Estimated an 18% reduction in transit mileage and 15% lower fleet fuel costs across 40 partner pantries by analyzing dispatch logs in Excel and clustering last-mile delivery routes across 6 counties.",
-        "Diagnosed warehouse bottlenecks across a 7-million-pound regional food network, using process analysis to recommend ABC slotting and one-way lanes projected to cut walking 30% and boost throughput 22%."
+        "Redesigned warehouse workflows for a food bank handling 7M lbs of food, projecting a 30% drop in picking distance with ABC slotting and one-way aisles while reducing volunteer onboarding from 25 to 5 minutes with visual SOPs and boosting throughput 22%.",
+        "Estimated an 18% reduction in transit mileage and 15% lower fleet fuel costs across 40 partner pantries by analyzing dispatch logs in Excel and clustering last-mile delivery routes across 6 counties."
       ]
     },
     {
@@ -517,7 +510,7 @@
       "Tableau",
       "Excel (VBA, Power Query)",
       "SAP S/4HANA",
-      "R",
+      "R", "Aha!", "LangChain", "ChromaDB",
       "PowerPoint"
     ],
     "certifications": [
